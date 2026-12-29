@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { DEFAULT_MODEL } from '../src/judge.js';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { basename } from 'node:path';
@@ -15,7 +16,7 @@ Options
   --max-pages <n>     Pages per site (default: 40)
   --delay <ms>        Minimum delay between requests (default: 1000)
   --threshold <0-1>   Failure threshold (default: 0.6)
-  --model <name>      LLM model (default: gpt-4o-mini, or $FIR_MODEL)
+  --model <name>      LLM model (default: gpt-6-luna, or $FIR_MODEL)
   --out <dir>         Output folder (default: reports/<date>[-dry-run])
   --dry-run           Crawl and match only; no LLM calls
 
@@ -46,7 +47,7 @@ const rows = await runBatch(sites, tasks, {
   threshold: Number(args.threshold || 0.6),
   minPages: Number(args['min-pages'] || 5),
   dryRun: Boolean(args.dryRun),
-  llm: { apiKey, model: args.model || process.env.FIR_MODEL || 'gpt-4o-mini', baseUrl: process.env.FIR_BASE_URL },
+  llm: { apiKey, model: args.model || process.env.FIR_MODEL || DEFAULT_MODEL, baseUrl: process.env.FIR_BASE_URL },
 }, {
   log: (m) => console.error(m),
   onReport: (site, report) => writeFile(`${out}/${new URL(site.url).host.replace(/^www\./, '')}.json`, JSON.stringify(report, null, 2)),

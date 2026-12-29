@@ -70,7 +70,7 @@ Try it without an API key: `--dry-run` crawls the site and shows which page woul
 | `--tasks <file>` | `tasks/ecommerce.json` | The intents to test |
 | `--max-pages <n>` | `40` | Crawl budget |
 | `--threshold <0-1>` | `0.6` | Confidence below which an intent fails |
-| `--model <name>` | `gpt-4o-mini` | Any model on an OpenAI-compatible API |
+| `--model <name>` | `gpt-6-luna` | Any model on an OpenAI-compatible API |
 | `--base-url <url>` | OpenAI | For Azure, OpenRouter, local models, etc. |
 | `--out <file>` | `fir-<host>-<date>.json` | Full JSON report with evidence |
 | `--dry-run` | | No LLM calls |
@@ -119,6 +119,7 @@ Be careful with the numbers, and read this before you quote one.
 - **Static HTML only.** v0 reads server-rendered HTML. Content that only appears after JavaScript runs, inside a chat widget, or behind a login is invisible to it, and counts as not found. On JavaScript-heavy sites, FIR will be overstated.
 - **Findability, not task completion.** v0 checks whether the answer *exists and can be found* in public pages. It does not yet try to *complete* a task (add to cart, fill a form).
 - **The LLM is the judge.** Verdicts are deterministic per run (`temperature: 0`) but model-dependent. Report the model with any number you publish. The JSON report keeps the evidence so verdicts can be audited.
+- **The default model changed on 29 December 2026.** The DACH 2026 study used `gpt-4o-mini`, which OpenAI retires on 14 January 2027. On 79 hand-labelled verdicts, judged again from the same excerpts, `gpt-4o-mini` agreed with the human on 71 (90%, 4 wrong passes, 4 wrong failures) and `gpt-6-luna` on 64 (81%, 2 wrong passes, 13 wrong failures). The new model often fails two-part questions when only one part is answered, such as contact details without opening hours. So don't compare its FIR with the 2026 study, and check every failure by hand before you publish it.
 - **Crawl budget matters.** A 40-page crawl of a 10,000-page site is a sample. Increase `--max-pages` for real audits.
 
 ## Roadmap

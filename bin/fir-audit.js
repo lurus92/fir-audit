@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { DEFAULT_MODEL } from '../src/judge.js';
 import { writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { audit, loadTasks, VERSION } from '../src/audit.js';
@@ -13,7 +14,7 @@ Options
   --max-pages <n>       Pages to crawl (default: 40)
   --delay <ms>          Minimum delay between requests (default: 1000)
   --threshold <0-1>     Confidence below which an intent counts as failed (default: 0.6)
-  --model <name>        LLM model (default: gpt-4o-mini, or $FIR_MODEL)
+  --model <name>        LLM model (default: gpt-6-luna, or $FIR_MODEL)
   --base-url <url>      OpenAI-compatible API base URL (default: $FIR_BASE_URL or OpenAI)
   --out <file>          Write the JSON report here (default: fir-<host>-<date>.json)
   --dry-run             Crawl and match pages to tasks, without calling an LLM
@@ -51,7 +52,7 @@ async function main() {
     delayMs: Number(args.delay || 1000),
     threshold: Number(args.threshold || 0.6),
     dryRun: Boolean(args.dryRun),
-    llm: { apiKey, model: args.model || process.env.FIR_MODEL || 'gpt-4o-mini', baseUrl: args['base-url'] || process.env.FIR_BASE_URL },
+    llm: { apiKey, model: args.model || process.env.FIR_MODEL || DEFAULT_MODEL, baseUrl: args['base-url'] || process.env.FIR_BASE_URL },
     log: (m) => console.error(m),
   });
 

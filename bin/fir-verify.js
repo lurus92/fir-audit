@@ -3,14 +3,14 @@
 // stored run (one LLM call per pass), write <report-dir>-verified.
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { withVerifier } from '../src/judge.js';
+import { withVerifier, DEFAULT_MODEL } from '../src/judge.js';
 import { failedIntentRate } from '../src/score.js';
 
 const dir = process.argv[2]?.replace(/\/$/, '');
 if (!dir) { console.log('Usage: fir-verify <report-dir>'); process.exit(1); }
 const apiKey = process.env.OPENAI_API_KEY;
 if (!apiKey) { console.error('OPENAI_API_KEY is not set.'); process.exit(1); }
-const llm = { apiKey, model: process.env.FIR_MODEL || 'gpt-4o-mini', baseUrl: process.env.FIR_BASE_URL || 'https://api.openai.com/v1' };
+const llm = { apiKey, model: process.env.FIR_MODEL || DEFAULT_MODEL, baseUrl: process.env.FIR_BASE_URL || 'https://api.openai.com/v1' };
 const out = `${dir}-verified`;
 await mkdir(out, { recursive: true });
 

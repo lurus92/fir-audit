@@ -3,6 +3,22 @@
 import { excerpt } from './retrieve.js';
 import { decodeEntities } from './html.js';
 
+// gpt-4o-mini, used for the DACH 2026 study, retires on 14 January 2027.
+// The replacement is stricter: see "The LLM is the judge" in the README.
+export const DEFAULT_MODEL = 'gpt-6-luna';
+
+// Shared request body. gpt-6 models reason by default and only accept
+// `temperature` with reasoning off, which also keeps the earlier behaviour.
+export function chatBody(model, messages) {
+  return {
+    model,
+    temperature: 0,
+    ...(/^gpt-6/.test(model) ? { reasoning_effort: 'none' } : {}),
+    response_format: { type: 'json_object' },
+    messages,
+  };
+}
+
 const norm = (x) => decodeEntities(String(x || '')).normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 // Is the judge's evidence quote really in the page? The judge stitches
@@ -84,14 +100,14 @@ async function chat(messages, { apiKey, model, baseUrl, fetchImpl }) {
   const res = await fetchImpl(`${baseUrl.replace(/\/$/, '')}/chat/completions`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify({ model, temperature: 0, response_format: { type: 'json_object' }, messages }),
+    body: JSON.stringify(chatBody(model, messages)),
   });
   if (!res.ok) throw new Error(`LLM request failed: ${res.status} ${await res.text()}`);
   const data = await res.json();
   return JSON.parse(data.choices?.[0]?.message?.content || '{}');
 }
 
-export async function verifyPass(taskText, quote, { apiKey, model = 'gpt-4o-mini', baseUrl = 'https://api.openai.com/v1', fetchImpl = fetch } = {}) {
+export async function verifyPass(taskText, quote, { apiKey, model = DEFAULT_MODEL, baseUrl = 'https://api.openai.com/v1', fetchImpl = fetch } = {}) {
   const out = await chat([
     { role: 'system', content: VERIFIER },
     { role: 'user', content: `Question: ${taskText}\n\nQuote: ${quote}` },
@@ -107,7 +123,7 @@ export async function withVerifier(result, taskText, llm) {
   return { ...result, fulfilled: false, verifier: 'rejected', reason: `Quote does not answer the task on its own: ${v.reason} (judge: ${result.reason})` };
 }
 
-export async function judge(task, candidates, { apiKey, model = 'gpt-4o-mini', baseUrl = 'https://api.openai.com/v1', fetchImpl = fetch } = {}) {
+export async function judge(task, candidates, { apiKey, model = DEFAULT_MODEL, baseUrl = 'https://api.openai.com/v1', fetchImpl = fetch } = {}) {
   if (!candidates.length) {
     return { fulfilled: false, confidence: 1, evidence_url: null, answer: '', reason: 'No crawled page matched this task.' };
   }
@@ -116,15 +132,10 @@ export async function judge(task, candidates, { apiKey, model = 'gpt-4o-mini', b
   const res = await fetchImpl(`${baseUrl.replace(/\/$/, '')}/chat/completions`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify({
-      model,
-      temperature: 0,
-      response_format: { type: 'json_object' },
-      messages: [
-        { role: 'system', content: SYSTEM },
-        { role: 'user', content: `Task: ${task.task}\n\nPage excerpts:\n\n${excerpts}` },
-      ],
-    }),
+    body: JSON.stringify(chatBody(model, [
+      { role: 'system', content: SYSTEM },
+      { role: 'user', content: `Task: ${task.task}\n\nPage excerpts:\n\n${excerpts}` },
+    ])),
   });
   if (!res.ok) throw new Error(`LLM request failed: ${res.status} ${await res.text()}`);
   const data = await res.json();

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { cleanHtml } from '../src/html.js';
 import { excerpt } from '../src/retrieve.js';
-import { judge } from '../src/judge.js';
+import { judge, chatBody } from '../src/judge.js';
 
 const MENU = '<nav>' + Array.from({ length: 400 }, (_, i) => `<a href="/c/${i}">Kategorie ${i}</a>`).join('') + '</nav>';
 
@@ -61,4 +61,10 @@ test('the verifier turns an unsupported pass into a failure', async () => {
   assert.equal(vague.verifier, 'rejected');
   const good = await withVerifier({ fulfilled: true, confidence: 1, evidence_quote: 'TWINT, Visa, Mastercard, Rechnung', reason: 'ok' }, 'Which payment methods?', llm);
   assert.equal(good.verifier, 'confirmed');
+});
+
+test('gpt-6 models get reasoning switched off, other models do not', () => {
+  assert.equal(chatBody('gpt-6-luna', []).reasoning_effort, 'none');
+  assert.equal('reasoning_effort' in chatBody('gpt-4o-mini', []), false);
+  assert.equal(chatBody('gpt-6-luna', []).temperature, 0);
 });
