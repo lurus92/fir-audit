@@ -1,0 +1,457 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.manor.ch",
+  "auditedAt": "2026-10-22T15:45:55.150Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.manor.ch/de/u/service-keyclub",
+      "https://www.manor.ch/de/u/service-geschenkverpackungen",
+      "https://www.manor.ch/de/u/agb",
+      "https://www.manor.ch/de/u/lieferbedingungen",
+      "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "https://careers.manor.ch/de/kontakt",
+      "https://careers.manor.ch/fr/contact"
+    ],
+    "pagesSkipped": 3,
+    "skipped": [
+      {
+        "url": "https://helpcenter.manor.ch/hc/de",
+        "reason": "403 text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://helpcenter.manor.ch/hc/de?_gl=1\\&lt;em&gt;r497q2\\&lt;/em&gt;_gcl_au\\&lt;em&gt;MTMyMzQ5NjY4MC4xNzMzNzQ5NTE4\\&lt;/em&gt;FPAU\\&lt;em&gt;MTMyMzQ5NjY4MC4xNzMzNzQ5NTE4\\&lt;/em&gt;_ga\\&lt;em&gt;MTAxNjM1NTY1NS4xNjg2MzcwMzMz\\&lt;/em&gt;_ga_VZHR3TWJFR\\&lt;em&gt;MTczMzkwNTI4OS4xNDA5LjEuMTczMzkwOTQ3NS4wLjAuMTgzNTc3NTY0Mg..\\&lt;/em&gt;_fplc\\*RmJyMnV1UkNJQ0JZRzFZanlDM2RkUTRPTVZOMnMxSUo2eE9JemxjUVl3S0ExblIwVzFERlFUOVBtZk9CVHJsSHQ5ZUxvMHFDY3FIRXZsek5ONWFRcXNJZTV6ZWxxeWx5YkxvaERKZThUV095JTJCN1haNkhwUDVSd1RPVGpvekElM0QlM0Q.",
+        "reason": "403 text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://helpcenter.manor.ch/hc/fr",
+        "reason": "403 text/html; charset=UTF-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 1,
+    "fir": 0.1,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 1,
+        "fir": 0.25
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/exclusions",
+        "https://www.manor.ch/de/u/black-friday-deals",
+        "https://www.manor.ch/de/u/whatsapp"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Sie können die Ware innerhalb von 30 Tagen nach Erhalt retournieren",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item after receipt.",
+      "reason": "The excerpt clearly states that items can be returned within 30 days after receipt, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/exclusions"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/black-friday-deals"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/whatsapp"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/click-and-collect",
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/whatsapp"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Kostenpflichtige Rückgabe per Post: Die Versandkosten gehen zulasten der Kundin / des Kunden.",
+      "quote_verified": true,
+      "answer": "Returns are not free; customers must pay for return shipping.",
+      "reason": "The excerpt clearly states that return shipping costs are the responsibility of the customer.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/click-and-collect"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/whatsapp"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/u/click-and-collect",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/suppliers",
+        "https://www.manor.ch/de/u/marketplace"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/u/lieferbedingungen",
+      "evidence_quote": "Für Bestellungen ab 200.– ist die Heimlieferung kostenlos - 6.50 Lieferkosten für Bestellungen unter 200.–.",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over 200.–; otherwise, it costs 6.50.",
+      "reason": "The excerpts provide a clear answer regarding shipping costs and the order value for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/click-and-collect"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/suppliers"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/marketplace"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/marketplace",
+        "https://www.manor.ch/de/u/click-and-collect",
+        "https://www.manor.ch/de/shop/heim-haushalt/kueche/fondue-raclette/c/living-kitchen-tabletop-cooking",
+        "https://www.manor.ch/de/u/lieferbedingungen"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/lieferbedingungen",
+      "evidence_quote": "Bei Click + Collect und der Heimlieferung von Manor Produkten wird die Bestellung innerhalb von zwei bis fünf Arbeitstagen geliefert.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes between 2 to 5 working days.",
+      "reason": "The excerpts provide a specific timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/marketplace"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/click-and-collect"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/heim-haushalt/kueche/fondue-raclette/c/living-kitchen-tabletop-cooking"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.manor.ch/de/u/exclusions",
+        "https://www.manor.ch/de/u/mastercard",
+        "https://www.manor.ch/de/u/facts",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/black-friday-deals"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Lieferungen erfolgen nur an Adressen in der Schweiz oder Liechtenstein",
+      "quote_verified": true,
+      "answer": "We deliver only to Switzerland and Liechtenstein.",
+      "reason": "The excerpts clearly state the delivery locations as Switzerland and Liechtenstein, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/exclusions"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mastercard"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/facts"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/black-friday-deals"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "The judge has not considered page https://www.manor.ch/de/u/agb where it is explicitly said that they send only to Switzerland and Liechtenstein"
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/mymanor",
+        "https://www.manor.ch/de/u/mastercard",
+        "https://www.manor.ch/de/u/marketplace"
+      ],
+      "fulfilled": false,
+      "confidence": 0.9,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Alle Produkte und Dienstleistungen sind mit den auf der Website angegebenen Zahlungsmitteln zu bezahlen.",
+      "quote_verified": true,
+      "answer": "The accepted payment methods are listed on the website.",
+      "reason": "The excerpt specifies that all products and services must be paid with the payment methods indicated on the website, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mymanor"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mastercard"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/marketplace"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/exclusions",
+        "https://www.manor.ch/de/u/mastercard",
+        "https://www.manor.ch/de/u/mymanor",
+        "https://www.manor.ch/de/shop/heim-haushalt/kueche/fondue-raclette/c/living-kitchen-tabletop-cooking"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Beim Kauf auf Rechnung durch Privatkunden müssen Rechnungsadresse und Lieferadresse identisch sein.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice, but the billing and delivery addresses must be the same.",
+      "reason": "The excerpt explicitly states the requirement for paying by invoice, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/exclusions"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mastercard"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mymanor"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/heim-haushalt/kueche/fondue-raclette/c/living-kitchen-tabletop-cooking"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/suppliers",
+        "https://careers.manor.ch/de/kontakt",
+        "https://www.manor.ch/de/u/mastercard",
+        "https://careers.manor.ch/fr/contact"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Tel.: 0848 802 804 Öffnungszeiten Kundendienst: Montag bis Freitag: von 9:00 bis 19:00 Samstag: von 9:00 bis 12:00 und von 13:00 bis 16:00",
+      "quote_verified": true,
+      "answer": "You can reach customer service at 0848 802 804, available Mon-Fri 9:00-19:00 and Sat 9:00-12:00, 13:00-16:00.",
+      "reason": "The excerpts provide a specific contact number and detailed availability times for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/suppliers"
+        },
+        {
+          "url": "https://careers.manor.ch/de/kontakt"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mastercard"
+        },
+        {
+          "url": "https://careers.manor.ch/fr/contact"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/u/marketplace",
+        "https://www.manor.ch/de/u/click-and-collect"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/marketplace",
+      "evidence_quote": "Verfolgen Sie die Lieferung in Ihrem Konto und erhalten Sie Updates per E-Mail.",
+      "quote_verified": false,
+      "answer": "You can track your order in your account and receive updates via email.",
+      "reason": "The excerpt provides a specific method to track orders through the user's account and email updates.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/marketplace"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/click-and-collect"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Clearly written on the website"
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/",
+        "https://www.manor.ch/de/u/mastercard-versicherungen"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Garantiefälle werden im Warenhaus an der Kasse der jeweiligen Abteilung abgehandelt.",
+      "quote_verified": true,
+      "answer": "Warranty claims are handled at the department's cash register in the store.",
+      "reason": "The excerpt provides a specific process for making a warranty claim, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/mastercard-versicherungen"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 7,
+    "failures_human_confirmed": 1,
+    "failures_total": 1
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.galaxus.ch",
+  "auditedAt": "2026-10-22T15:35:05.097Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.galaxus.ch/de/paymentoptions",
+      "https://www.galaxus.ch/de/paymentoptions/invoice/private",
+      "https://www.galaxus.ch/de/paymentoptions/invoice/business",
+      "https://www.galaxus.ch/de/paymentoptions/instalment-payment",
+      "https://mobile.galaxus.ch/de/agb"
+    ],
+    "pagesSkipped": 3,
+    "skipped": [
+      {
+        "url": "https://www.galaxus.ch/de/after-sales/service-cases/register",
+        "reason": "disallowed by robots.txt"
+      },
+      {
+        "url": "https://www.galaxus.ch/de/wrong-delivery/cases/register",
+        "reason": "disallowed by robots.txt"
+      },
+      {
+        "url": "https://www.galaxus.ch/de/explore/hot-new-products",
+        "reason": "disallowed by robots.txt"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 2,
+    "fir": 0.2,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 2,
+        "fir": 0.4
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/guide/7",
+        "https://www.galaxus.ch/de/wiki/3012",
+        "https://www.galaxus.ch/de/wiki/5551"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/guide/7",
+      "evidence_quote": "Ob und wie lange du ein Produkt zurückgeben kannst, siehst du Auf dem Produkt unter «Produktinformationen»",
+      "quote_verified": true,
+      "answer": "You can return an item within 5 calendar days after delivery.",
+      "reason": "The excerpts specify a return period of 5 calendar days for reporting delivery issues, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/7"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/3012"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/5551"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/paymentoptions",
+        "https://www.galaxus.ch/de/wiki/3012",
+        "https://www.galaxus.ch/de/guide/7"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/guide/7",
+      "evidence_quote": "Rücksendekosten Abgabe in einer Filiale: kostenlos Postversand/Abholung bei dir zu Hause: CHF 7.-",
+      "quote_verified": true,
+      "answer": "Returns are free if dropped off at a store; otherwise, return shipping costs CHF 7.",
+      "reason": "The excerpts clearly state the return shipping costs and conditions, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/3012"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/7"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/28",
+        "https://www.galaxus.ch/de/wiki/556",
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/guide/7"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/guide/28",
+      "evidence_quote": "Ab einem Bestellwert CHF 50.– erfolgt der Versand sämtlicher Produkte und Bestellungen prinzipiell kostenlos an Adressen in der Schweiz und in Liechtenstein.",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over CHF 50; otherwise, it costs CHF 4.90.",
+      "reason": "The excerpts provide a clear answer regarding shipping costs and the threshold for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/28"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/556"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/7"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/guide/28",
+        "https://www.galaxus.ch/de/wiki/556",
+        "https://www.galaxus.ch/de/guide/7"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.galaxus.ch/de/guide/28",
+      "evidence_quote": "Heute bestellt, morgen geliefert. Die Zustellung erfolgt in der Regel am nächsten Arbeitstag.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes typically one business day.",
+      "reason": "The excerpt clearly states that delivery is usually the next business day after ordering.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/28"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/556"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/7"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://mobile.galaxus.ch/mobile/de/",
+        "https://mobile.galaxus.ch/de/agb",
+        "https://www.galaxus.ch/de/guide/28",
+        "https://www.galaxus.ch/de/wiki/556",
+        "https://www.galaxus.ch/de/page/internationale-computerspielesammlung-ist-vorerst-gescheitert-43186"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/guide/28",
+      "evidence_quote": "Wir liefern nur in die Schweiz und nach Liechtenstein.",
+      "quote_verified": true,
+      "answer": "We deliver only to Switzerland and Liechtenstein.",
+      "reason": "The excerpts clearly state the delivery countries as Switzerland and Liechtenstein, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://mobile.galaxus.ch/mobile/de/"
+        },
+        {
+          "url": "https://mobile.galaxus.ch/de/agb"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/28"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/556"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/page/internationale-computerspielesammlung-ist-vorerst-gescheitert-43186"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.galaxus.ch/de/paymentoptions",
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/paymentoptions/instalment-payment",
+        "https://www.galaxus.ch/de/paymentoptions/invoice/private"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/paymentoptions",
+      "evidence_quote": "Kredit- oder Debitkarte, TWINT, Vorauszahlung, Ratenzahlung, PayPal, PostFinance E-Finance, Google Pay, Geschenkgutscheine.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include credit/debit cards, TWINT, PayPal, and more.",
+      "reason": "The excerpts provide a clear list of accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions/instalment-payment"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions/invoice/private"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.galaxus.ch/de/paymentoptions",
+        "https://www.galaxus.ch/de/paymentoptions/invoice/business",
+        "https://www.galaxus.ch/de/paymentoptions/invoice/private",
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/paymentoptions",
+      "evidence_quote": "Bei uns hast du die Möglichkeit, deine Bestellung unkompliziert auf Rechnung zu bezahlen.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice after a credit check.",
+      "reason": "The excerpt clearly states that customers can pay by invoice after a credit check, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions/invoice/business"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/paymentoptions/invoice/private"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/forum",
+        "https://www.galaxus.ch/de/guide/28",
+        "https://www.galaxus.ch/de/wiki/556"
+      ],
+      "fulfilled": false,
+      "confidence": 0.9,
+      "evidence_url": "https://www.galaxus.ch/de/guide/5",
+      "evidence_quote": "Die Kundschaft kann die Garantie eines gekauften Produkts um einen Express-Austausch-Service erweitern.",
+      "quote_verified": true,
+      "answer": "You can reach customer service via phone or email. Their availability is not specified in the excerpts.",
+      "reason": "The excerpts provide a contact method (phone or email) for customer service, but do not specify their availability.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/forum"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/28"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/556"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Agree with the judge"
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/28",
+        "https://www.galaxus.ch/de/wiki/556",
+        "https://www.galaxus.ch/de/after-sales",
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478"
+      ],
+      "fulfilled": false,
+      "confidence": 0,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide information on how to track an order.",
+      "reason": "There is no specific information or steps provided for tracking an order in the excerpts.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/28"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/556"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/after-sales"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": ""
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.galaxus.ch/de/guide/5",
+        "https://www.galaxus.ch/de/wiki/478",
+        "https://www.galaxus.ch/de/wiki/3012",
+        "https://www.galaxus.ch/de/guide/14",
+        "https://www.galaxus.ch/de/page/clayface-es-wird-haesslich-verdammt-haesslich-44149"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.galaxus.ch/de/guide/5",
+      "evidence_quote": "Digitec Galaxus bzw. der Händler übernimmt während 2 Jahren nach der Lieferung ... die Garantie für Mängelfreiheit und Funktionsfähigkeit des bestellten Produkte.",
+      "quote_verified": true,
+      "answer": "The warranty lasts for 2 years after delivery. To claim, follow the return process in your customer account.",
+      "reason": "The excerpts provide a clear warranty duration of 2 years and mention following a specific return process for claims.",
+      "excerpts": [
+        {
+          "url": "https://www.galaxus.ch/de/guide/5"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/478"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/wiki/3012"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/guide/14"
+        },
+        {
+          "url": "https://www.galaxus.ch/de/page/clayface-es-wird-haesslich-verdammt-haesslich-44149"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 6,
+    "failures_human_confirmed": 2,
+    "failures_total": 2
+  }
+}

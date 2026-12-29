@@ -1,0 +1,475 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.otto.de",
+  "auditedAt": "2026-10-22T15:56:54.627Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.otto.de/service/agb/",
+      "https://www.otto.de/shoppages/service/payment",
+      "https://www.otto.de/service/ottopayments/",
+      "https://www.otto.de/contact-contact/support",
+      "https://www.otto.de/shoppages/service/contact",
+      "https://www.otto.de/shoppages/service/lieferung",
+      "https://www.otto.de/contact-contact/general-inquiry",
+      "https://www.otto.de/service/ruecksendung/",
+      "https://www.otto.de/service/contact/",
+      "https://www.otto.de/shoppages/information_zur_barrierefreiheit",
+      "https://www.otto.de/service/ottoversprechen/",
+      "https://www.otto.de/service/faqs_otto_marktplatz/",
+      "https://www.otto.de/shoppages/service/ottopayments",
+      "https://www.otto.de/service/faq/informationen_geschenkgutscheine_rabatte/",
+      "https://www.otto.de/service/up/",
+      "https://www.otto.de/shoppages/service/faq",
+      "https://www.otto.de/shoppages/contact",
+      "https://www.otto.de/shoppages/service/agb",
+      "https://www.otto.de/contact-feedback/feedback",
+      "https://www.otto.de/service/installation/",
+      "https://www.otto.de/service/mitnahme/",
+      "https://www.otto.de/service/guarantee/",
+      "https://www.otto.de/service/ordercellphonehandyservices/",
+      "https://www.otto.de/service/faq/",
+      "https://www.otto.de/shoppages/service/up_teilnahmebedingungen"
+    ],
+    "pagesSkipped": 2,
+    "skipped": [
+      {
+        "url": "https://www.otto.de/contact-contact/otto_versprechen_voraussetzungen_erfuellt",
+        "reason": "400 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.otto.de/contact-callback/callback?selectedTopic=13",
+        "reason": "400 text/html; charset=utf-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.otto.de/service/agb/",
+        "https://www.otto.de/shoppages/service/agb",
+        "https://www.otto.de/shoppages/service/up_teilnahmebedingungen",
+        "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen",
+        "https://www.otto.de/shoppages/service/faq"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/service/agb/",
+      "evidence_quote": "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen den Vertrag mit uns zu widerrufen.",
+      "quote_verified": true,
+      "answer": "You have 14 days to return an item.",
+      "reason": "The excerpts clearly state that you have the right to withdraw from the contract within fourteen days.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/service/agb/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/agb"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/up_teilnahmebedingungen"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/service/up/",
+        "https://www.otto.de/service/ruecksendung/",
+        "https://www.otto.de/service/mitnahme/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/service/ruecksendung/",
+      "evidence_quote": "innerhalb von 30 Tagen ab Erhalt der Ware zur Rücksendung anmelden und in diesem Zeitraum kostenlos an den jeweiligen Verkäufer zurücksenden",
+      "quote_verified": true,
+      "answer": "Returns are free within 30 days of receiving the goods.",
+      "reason": "The excerpts clearly state that returns can be registered within 30 days and are free of charge.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/service/up/"
+        },
+        {
+          "url": "https://www.otto.de/service/ruecksendung/"
+        },
+        {
+          "url": "https://www.otto.de/service/mitnahme/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/service/up/",
+        "https://www.otto.de/shoppages/service/lieferung",
+        "https://www.otto.de/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/service/faq",
+      "evidence_quote": "GRATIS Versand ab einem Bestellwert von 59,95 € bei Artikeln vom Verkäufer OTTO.",
+      "quote_verified": true,
+      "answer": "Shipping costs €4.95 for packages, free from €59.95 order value.",
+      "reason": "The excerpts provide specific shipping costs and the order value required for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/service/up/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/lieferung"
+        },
+        {
+          "url": "https://www.otto.de/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/lieferung",
+        "https://www.otto.de/service/mitnahme/",
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/service/up/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/service/lieferung",
+      "evidence_quote": "Vorrätige Artikel sind in der Regel innerhalb von nur 1-2 Werktagen (Montag-Samstag) mit dem Hermes Paketversand bei dir.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 1-2 working days for available items.",
+      "reason": "The excerpts clearly state the delivery time for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/lieferung"
+        },
+        {
+          "url": "https://www.otto.de/service/mitnahme/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/service/up/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/service/datenschutz/",
+        "https://www.otto.de/shoppages/information_zur_barrierefreiheit",
+        "https://www.otto.de/shoppages/service/ottopayments/datenschutzinformationen_otto_payments"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/service/faq",
+      "evidence_quote": "Wir liefern ausschließlich innerhalb Deutschlands.",
+      "quote_verified": true,
+      "answer": "We deliver exclusively within Germany.",
+      "reason": "The excerpt clearly states that deliveries are only made within Germany, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/service/datenschutz/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/information_zur_barrierefreiheit"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/ottopayments/datenschutzinformationen_otto_payments"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "The page says that they only deliver to Germany and not abroad, being very precise"
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/payment",
+        "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen",
+        "https://www.otto.de/shoppages/service/ottopayments/datenschutzinformationen_otto_payments",
+        "https://www.otto.de/service/ottopayments/datenschutzinformationen_otto_payments",
+        "https://www.otto.de/service/ottopayments/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/service/ottopayments/",
+      "evidence_quote": "Die folgenden Zahlungsarten anbieten: Kauf auf Rechnung (Bonität vorausgesetzt) Ratenzahlung (Bonität vorausgesetzt, gegen Aufpreis) PayPal Lastschrift Kreditkarte/Debitkarte Vorkasse",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include invoice, installment payment, PayPal, direct debit, credit/debit card, and prepayment.",
+      "reason": "The excerpts clearly list the accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/payment"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/ottopayments/datenschutzinformationen_otto_payments"
+        },
+        {
+          "url": "https://www.otto.de/service/ottopayments/datenschutzinformationen_otto_payments"
+        },
+        {
+          "url": "https://www.otto.de/service/ottopayments/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen",
+        "https://www.otto.de/shoppages/service/payment",
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/service/datenschutz/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen",
+      "evidence_quote": "Kauf auf Rechnung (Bonität vorausgesetzt): 30 Tage nach Rechnungsdatum",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice (Kauf auf Rechnung) within 30 days after the invoice date, subject to creditworthiness.",
+      "reason": "The excerpts clearly state that payment by invoice is possible, specifying the timeframe and conditions.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/ottopayments_zahlungsbedingungen"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/payment"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/service/datenschutz/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.otto.de/service/ruecksendung/",
+        "https://www.otto.de/shoppages/service/contact",
+        "https://www.otto.de/service/contact/",
+        "https://www.otto.de/service/ottopayments/",
+        "https://www.otto.de/shoppages/service/ottopayments"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/service/contact",
+      "evidence_quote": "Hilfe & Kontakt - in beiden Fällen können wir dir schnell und gezielt helfen.",
+      "quote_verified": true,
+      "answer": "You can reach customer service via 'Hilfe & Kontakt' for assistance.",
+      "reason": "The excerpts provide a clear route to contact customer service through 'Hilfe & Kontakt', fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/service/ruecksendung/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/contact"
+        },
+        {
+          "url": "https://www.otto.de/service/contact/"
+        },
+        {
+          "url": "https://www.otto.de/service/ottopayments/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/ottopayments"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.otto.de/shoppages/service/faq",
+        "https://www.otto.de/service/faq/",
+        "https://www.otto.de/shoppages/service/lieferung",
+        "https://www.otto.de/shoppages/service/up_teilnahmebedingungen",
+        "https://www.otto.de/service/datenschutz/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/shoppages/service/faq",
+      "evidence_quote": "Den aktuellen Lieferstatus einer Bestellung siehst du immer unter Mein Konto.",
+      "quote_verified": true,
+      "answer": "You can track your order status under 'Mein Konto' on the website.",
+      "reason": "The excerpt provides a specific location ('Mein Konto') where the order status can be tracked, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/shoppages/service/faq"
+        },
+        {
+          "url": "https://www.otto.de/service/faq/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/lieferung"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/up_teilnahmebedingungen"
+        },
+        {
+          "url": "https://www.otto.de/service/datenschutz/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.otto.de/service/guarantee/",
+        "https://www.otto.de/service/ottoversprechen/",
+        "https://www.otto.de/shoppages/nutzungsbedingungen",
+        "https://www.otto.de/service/agb/",
+        "https://www.otto.de/shoppages/service/agb"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.otto.de/service/guarantee/",
+      "evidence_quote": "Solltest du innerhalb der gesetzlichen Gewährleistung von 2 Jahren eine Reklamation haben, so sind wir selbstverständlich immer gerne für dich da.",
+      "quote_verified": true,
+      "answer": "The warranty is 2 years. For claims, contact the designated phone number for the OTTO Long-Term Warranty.",
+      "reason": "The excerpts clearly state the warranty duration of 2 years and provide a contact method for warranty claims.",
+      "excerpts": [
+        {
+          "url": "https://www.otto.de/service/guarantee/"
+        },
+        {
+          "url": "https://www.otto.de/service/ottoversprechen/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/nutzungsbedingungen"
+        },
+        {
+          "url": "https://www.otto.de/service/agb/"
+        },
+        {
+          "url": "https://www.otto.de/shoppages/service/agb"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 7,
+    "failures_human_confirmed": 0,
+    "failures_total": 0
+  }
+}

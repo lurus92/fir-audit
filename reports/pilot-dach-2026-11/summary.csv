@@ -1,0 +1,21 @@
+name,url,country,type,size,status,pages,service_pages,tasks_matched,tasks_total,fir,failed,note
+aboutyou.de,https://www.aboutyou.de,,,,no-help-content,40,0,0,,,,no help or policy page reachable without JavaScript
+baechli-bergsport.ch,https://www.baechli-bergsport.ch,,,,ok,40,20,10,10,0.100,1,1/1 failures human-confirmed
+bergfreunde.de,https://www.bergfreunde.de,,,,no-help-content,40,0,0,,,,no help or policy page reachable without JavaScript
+blue-tomato.com,https://www.blue-tomato.com,,,,ok,40,29,10,10,0,0,0/0 failures human-confirmed
+brack.ch,https://www.brack.ch,,,,ok,40,13,10,10,0.100,1,1/1 failures human-confirmed
+freitag.ch,https://www.freitag.ch,,,,unreachable,0,0,0,,,,fetch failed
+fust.ch,https://www.fust.ch,,,,blocked,0,0,0,,,,403 text/html;charset=utf-8
+galaxus.ch,https://www.galaxus.ch,,,,ok,40,5,10,10,0.200,2,2/2 failures human-confirmed
+hervis.at,https://www.hervis.at,,,,low-coverage,40,3,0,,,,only 3 help/policy page(s) reachable without JavaScript
+interdiscount.ch,https://www.interdiscount.ch,,,,blocked,0,0,0,,,,403 text/html;charset=utf-8
+mammut.com,https://www.mammut.com,,,,ok,40,5,10,10,0,0,0/0 failures human-confirmed
+manor.ch,https://www.manor.ch,,,,ok,40,7,10,10,0.100,1,1/1 failures human-confirmed
+mediamarkt.de,https://www.mediamarkt.de,,,,blocked,0,0,0,,,,403 text/html; charset=UTF-8
+ochsnersport.ch,https://www.ochsnersport.ch,,,,ok,40,19,10,10,0,0,0/0 failures human-confirmed
+on.com,https://www.on.com,,,,no-help-content,40,0,0,,,,no help or policy page reachable without JavaScript
+otto.de,https://www.otto.de,,,,ok,40,25,10,10,0,0,0/0 failures human-confirmed
+tchibo.de,https://www.tchibo.de,,,,ok,40,33,10,10,0.100,1,1/1 failures human-confirmed
+transa.ch,https://www.transa.ch,,,,ok,40,30,10,10,0,0,0/0 failures human-confirmed
+xxxlutz.at,https://www.xxxlutz.at,,,,blocked,0,0,0,,,,403 text/html; charset=UTF-8
+zalando.ch,https://www.zalando.ch,,,,blocked,0,0,0,,,,403 text/html

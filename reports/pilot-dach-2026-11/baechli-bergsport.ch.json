@@ -1,0 +1,457 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.baechli-bergsport.ch",
+  "auditedAt": "2026-10-22T15:52:37.164Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/",
+      "https://www.baechli-bergsport.ch/de/service/faq/faq-ruckgabe-und-umtausch/",
+      "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+      "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/",
+      "https://www.baechli-bergsport.ch/de/baechli/kontakt",
+      "https://www.baechli-bergsport.ch/fr/baechli/contact",
+      "https://www.baechli-bergsport.ch/de/service",
+      "https://www.baechli-bergsport.ch/de/service/geschenkkarten",
+      "https://www.baechli-bergsport.ch/de/service/dienstleistungen",
+      "https://www.baechli-bergsport.ch/de/service/vorteile",
+      "https://www.baechli-bergsport.ch/de/service/mietangebot",
+      "https://www.baechli-bergsport.ch/de/baechli/agb",
+      "https://www.baechli-bergsport.ch/fr/prestations/faq/service-client-et-garantie",
+      "https://www.baechli-bergsport.ch/fr/prestations/services",
+      "https://www.baechli-bergsport.ch/fr/prestations/faq/modes-de-paiement-securises",
+      "https://www.baechli-bergsport.ch/it/servizi/faq/metodi-di-pagamento-sicuri",
+      "https://www.baechli-bergsport.ch/fr/prestations/faq/retours-et-echanges-faciles",
+      "https://www.baechli-bergsport.ch/it/servizi/faq/resi-e-cambi-semplici",
+      "https://www.baechli-bergsport.ch/fr/prestations/faq/livraison-et-retrait-en-magasin",
+      "https://www.baechli-bergsport.ch/it/servizi/faq/spedizione-e-ritiro-in-filiale"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 1,
+    "fir": 0.1,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 1,
+        "fir": 0.2
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-ruckgabe-und-umtausch/",
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/mietangebot",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-ruckgabe-und-umtausch/",
+      "evidence_quote": "Ein Umtausch oder eine Rückgabe ist innerhalb von 30 Tagen ab Kaufdatum gegen Vorlage des Kaufnachweises möglich.",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item with proof of purchase.",
+      "reason": "The excerpts clearly state that returns can be made within 30 days of purchase with proof of purchase.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-ruckgabe-und-umtausch/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/mietangebot"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/dienstleistungen",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/insektenschutz/care-plus-52409-sos-gel?v1=52409-0001",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/hautschutz/ezeefit-55477-ankle-bootie-2mm?v1=55477-0001"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sensolar-45535-lip-balm?v1=45535-0001",
+      "evidence_quote": "30 Tage Rückgaberecht in jeder Filiale oder per Post Gratis Versand ab CHF 75.– mit Kundenkonto",
+      "quote_verified": true,
+      "answer": "Returns are free if you meet the conditions for free shipping (orders over CHF 75).",
+      "reason": "The excerpt clearly states that there is a 30-day return policy and free shipping for orders over CHF 75, indicating that returns can be free.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/dienstleistungen"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/insektenschutz/care-plus-52409-sos-gel?v1=52409-0001"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/hautschutz/ezeefit-55477-ankle-bootie-2mm?v1=55477-0001"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/de/service/dienstleistungen",
+        "https://www.baechli-bergsport.ch/it/servizi/faq/spedizione-e-ritiro-in-filiale",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+      "evidence_quote": "Bestellungen über CHF 75.– sind versandkostenfrei.",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over CHF 75. Costs are CHF 7.50 for orders below this.",
+      "reason": "The excerpts provide specific information about shipping costs and the threshold for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/dienstleistungen"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/it/servizi/faq/spedizione-e-ritiro-in-filiale"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/vorteile",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/insektenschutz/care-plus-52409-sos-gel?v1=52409-0001"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+      "evidence_quote": "Der Versand erfolgt bei uns so schnell wie möglich, in der Regel innerhalb von 1 bis 2 Arbeitstagen.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 1 to 2 working days.",
+      "reason": "The excerpts clearly state the delivery time as 1 to 2 working days, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/vorteile"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/insektenschutz/care-plus-52409-sos-gel?v1=52409-0001"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+      "evidence_quote": "Liefert Bächli Bergsport auch nach Deutschland oder ins Ausland? Ja, wir liefern ins Ausland gegen Kreditkarte.",
+      "quote_verified": true,
+      "answer": "Bächli Bergsport delivers to foreign countries, including Germany, but only against credit card payment.",
+      "reason": "The excerpts clearly state that Bächli Bergsport delivers to foreign countries, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/de/service/mietangebot",
+        "https://www.baechli-bergsport.ch/fr/prestations/faq/modes-de-paiement-securises"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/",
+      "evidence_quote": "Wir akzeptieren Kreditkarten (Visa, Mastercard) sowie Debitzahlungen via Postfinance und Twint.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods are credit cards (Visa, Mastercard), Postfinance, and Twint.",
+      "reason": "The excerpts provide a clear list of accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-zahlungsarten/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/mietangebot"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/fr/prestations/faq/modes-de-paiement-securises"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/service/mietangebot",
+        "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/baechli/agb",
+      "evidence_quote": "Kauf auf Rechnung ist grundsätzlich nur im Onlineshop",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice (Kauf auf Rechnung) in the online shop.",
+      "reason": "The excerpt explicitly states that payment by invoice is available in the online shop.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/mietangebot"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz",
+        "https://www.baechli-bergsport.ch/fr/baechli/contact",
+        "https://www.baechli-bergsport.ch/de/baechli/kontakt",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz",
+        "https://www.baechli-bergsport.ch/de/service/vorteile"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/fr/baechli/contact",
+      "evidence_quote": "Heures de téléphone : Lu-ve 08:00 - 12:00, 13:00 - 17:00",
+      "quote_verified": true,
+      "answer": "You can reach customer service at +41 44 826 76 76, available Mon-Fri 08:00-12:00, 13:00-17:00.",
+      "reason": "The excerpts provide a specific contact number and the exact hours of availability for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/fr/baechli/contact"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/kontakt"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/vorteile"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz",
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/",
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/baechli/kontakt",
+        "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001"
+      ],
+      "fulfilled": false,
+      "confidence": 0,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide information on how to track an order.",
+      "reason": "There is no specific information or steps provided for tracking an order in the excerpts.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb/datenschutz"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-versand-und-abholung/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/kontakt"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/erste-hilfe-hautschutz/sonnencreme-schutz/sensolar-45535-lip-balm?v1=45535-0001"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": ""
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/",
+        "https://www.baechli-bergsport.ch/de/baechli/agb",
+        "https://www.baechli-bergsport.ch/de/ausrustung/pflegemittel-reparatur",
+        "https://www.baechli-bergsport.ch/de/ausrustung/pflegemittel-reparatur/reparaturmaterial",
+        "https://www.baechli-bergsport.ch/fr/prestations/faq/service-client-et-garantie"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/",
+      "evidence_quote": "Wir übernehmen grundsätzlich während zwei Jahren die Garantie für alle Produkte.",
+      "quote_verified": true,
+      "answer": "The warranty is two years. To claim, contact customer support via email or phone.",
+      "reason": "The excerpts clearly state the warranty duration and provide a contact method for claims.",
+      "excerpts": [
+        {
+          "url": "https://www.baechli-bergsport.ch/de/service/faq/faq-kundensupport-und-garantie/"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/baechli/agb"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/pflegemittel-reparatur"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/de/ausrustung/pflegemittel-reparatur/reparaturmaterial"
+        },
+        {
+          "url": "https://www.baechli-bergsport.ch/fr/prestations/faq/service-client-et-garantie"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 3,
+    "failures_human_confirmed": 1,
+    "failures_total": 1
+  }
+}

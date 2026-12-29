@@ -1,0 +1,412 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.manor.ch",
+  "auditedAt": "2026-12-23T13:32:05.709Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.manor.ch/de/shop/beauty/beauty-sets/b/police/perfume_set",
+      "https://www.manor.ch/de/shop/b/police/web",
+      "https://www.manor.ch/de/shop/schmuck-uhren/uhren/herrenuhren/b/police/watches-men",
+      "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/b/roesle/living-electronics-kitchen-appliances-contact-panini-grills",
+      "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/b/berlinger-haus/living-electronics-kitchen-appliances-contact-panini-grills",
+      "https://www.manor.ch/de/shop/multimedia/computer-software/b/kontakt-chemie/multimedia-computer-software",
+      "https://www.manor.ch/de/shop/b/kontakt-chemie/web",
+      "https://www.manor.ch/de/shop/beauty/make-up/augen-make-up/kontaktlinsen/b/swati/gesundheit_kontaktlinsen",
+      "https://www.manor.ch/de/u/lieferbedingungen",
+      "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "https://www.manor.ch/de/u/service-keyclub",
+      "https://www.manor.ch/de/u/service-geschenkverpackungen",
+      "https://www.manor.ch/de/u/agb",
+      "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/c/living-electronics-kitchen-appliances-contact-panini-grills",
+      "https://www.manor.ch/de/shop/multimedia/b/kontakt-chemie/multimedia",
+      "https://www.manor.ch/de/shop/schmuck-uhren/b/police/bijouterie",
+      "https://www.manor.ch/de/shop/beauty/b/police/perfume",
+      "https://www.manor.ch/de/shop/beauty/parfum/b/police/perfume_perfume",
+      "https://www.manor.ch/de/shop/beauty/maennerpflege/b/police/care_men_herren",
+      "https://www.manor.ch/de/shop/beauty/beauty-sets/beauty-weihnachtssets/b/police/perfume_set_xmas",
+      "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman",
+      "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men",
+      "https://www.manor.ch/fr/shop/beaute/coffrets-beaute/b/police/perfume_set",
+      "https://www.manor.ch/it/shop/beauty/set-beauty/b/police/perfume_set",
+      "https://www.manor.ch/de/shop/schmuck-uhren/schmuck/b/police/jewelry",
+      "https://www.manor.ch/de/shop/schmuck-uhren/uhren/b/police/watches",
+      "https://www.manor.ch/de/shop/schmuck-uhren/uhren/damenuhren/b/police/watches-women",
+      "https://www.manor.ch/fr/shop/bijoux-montres/montres/montres-homme/b/police/watches-men",
+      "https://www.manor.ch/it/shop/gioielli-orologi/orologi/orologi-da-uomo/b/police/watches-men",
+      "https://www.manor.ch/fr/shop/bijoux-montres/b/police/bijouterie",
+      "https://www.manor.ch/it/shop/gioielli-orologi/b/police/bijouterie",
+      "https://www.manor.ch/fr/shop/beaute/b/police/perfume",
+      "https://www.manor.ch/de/shop/beauty/parfum/herren-parfum/b/police/perfume_men",
+      "https://www.manor.ch/fr/shop/beaute/parfum/b/police/perfume_perfume",
+      "https://www.manor.ch/it/shop/beauty/profumi/b/police/perfume_perfume",
+      "https://www.manor.ch/fr/shop/beaute/soins-pour-homme/b/police/care_men_herren",
+      "https://www.manor.ch/it/shop/beauty/cura-per-l-uomo/b/police/care_men_herren",
+      "https://www.manor.ch/it/shop/beauty/set-beauty/set-beauty-natale/b/police/perfume_set_xmas",
+      "https://www.manor.ch/fr/shop/beaute/coffrets-beaute/coffrets-parfums-homme/b/police/parfum_set_men"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 1,
+    "fir": 0.1,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 1,
+        "fir": 0.2
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Sie können die Ware innerhalb von 30 Tagen nach Erhalt retournieren",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item after receipt.",
+      "reason": "The excerpt clearly states that items can be returned within 30 days after receipt, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+        }
+      ]
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Kostenpflichtige Rückgabe per Post: Die Ware kann mit dem Lieferschein per Post an untenstehende Adresse retourniert werden. Die Versandkosten gehen zulasten der Kundin / des Kunden.",
+      "quote_verified": true,
+      "answer": "Returns are not free; customers must pay for return shipping.",
+      "reason": "The excerpts clearly state that return shipping costs are the responsibility of the customer.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+        }
+      ]
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/lieferbedingungen",
+      "evidence_quote": "Für Bestellungen ab 200.– ist die Heimlieferung kostenlos - 6.90 Lieferkosten für Bestellungen bis 200.–",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over CHF 200; otherwise, it costs CHF 6.90.",
+      "reason": "The excerpts provide specific shipping costs and the order value for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+        }
+      ]
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman",
+        "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men",
+        "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/c/living-electronics-kitchen-appliances-contact-panini-grills"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.manor.ch/de/u/lieferbedingungen",
+      "evidence_quote": "Lieferzeiten - Bei Click + Collect und der Heimlieferung von Manor Produkten wird die Bestellung innerhalb von 2 bis 3 Arbeitstagen geliefert.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 2 to 3 working days.",
+      "reason": "The excerpts provide a specific timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-damen/b/police/perfume_set_woman"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/beauty-sets/parfumsets-herren/b/police/parfum_set_men"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/c/living-electronics-kitchen-appliances-contact-panini-grills"
+        }
+      ]
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/lieferbedingungen"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/lieferbedingungen",
+      "evidence_quote": "Die Lieferungen sind auf die Schweiz (ohne Samnaun) und Liechtenstein beschränkt.",
+      "quote_verified": true,
+      "answer": "We deliver only to Switzerland (excluding Samnaun) and Liechtenstein.",
+      "reason": "The excerpts clearly state the delivery countries as Switzerland and Liechtenstein, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        }
+      ]
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/agb"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Alle Produkte und Dienstleistungen sind mit den auf der Website angegebenen Zahlungsmitteln zu bezahlen.",
+      "quote_verified": true,
+      "answer": "The accepted payment methods include credit card, invoice, and gift cards.",
+      "reason": "The excerpt specifies that all products and services must be paid with the payment methods indicated on the website, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/c/living-electronics-kitchen-appliances-contact-panini-grills",
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/",
+        "https://www.manor.ch/de/u/service-geschenkverpackungen"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Beim Kauf auf Rechnung durch Privatkunden müssen Rechnungsadresse und Lieferadresse identisch sein.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice, but the billing and delivery addresses must be the same.",
+      "reason": "The excerpt clearly states the requirement for paying by invoice, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/heim-reisen/elektro/kuechengeraete/kontaktgrills-panini-grills/c/living-electronics-kitchen-appliances-contact-panini-grills"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/service-geschenkverpackungen"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/shop/multimedia/computer-software/b/kontakt-chemie/multimedia-computer-software",
+        "https://www.manor.ch/de/shop/b/kontakt-chemie/web",
+        "https://www.manor.ch/de/shop/multimedia/b/kontakt-chemie/multimedia",
+        "https://www.manor.ch/de/u/service-geschenkverpackungen"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.manor.ch/de/u/agb",
+      "evidence_quote": "Tel.: 0848 802 804 Jetzt Helpcenter kontaktieren Öffnungszeiten Kundendienst: Montag bis Freitag: von 9:00 bis 19:00 Samstag: von 9:00 bis 12:00 und von 13:00 bis 16:00",
+      "quote_verified": true,
+      "answer": "You can reach customer service at 0848 802 804, available Mon-Fri 9:00-19:00, Sat 9:00-12:00 & 13:00-16:00.",
+      "reason": "The excerpts provide a specific contact number and detailed availability times for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/multimedia/computer-software/b/kontakt-chemie/multimedia-computer-software"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/b/kontakt-chemie/web"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/multimedia/b/kontakt-chemie/multimedia"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/service-geschenkverpackungen"
+        }
+      ]
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/lieferbedingungen",
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/u/service-geschenkverpackungen"
+      ],
+      "fulfilled": false,
+      "confidence": 0,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide information on how to track an order.",
+      "reason": "There is no specific information or instructions on tracking an order in the provided excerpts.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/lieferbedingungen"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/service-geschenkverpackungen"
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.manor.ch/de/u/agb",
+        "https://www.manor.ch/de/u/rueckgabebed-seite",
+        "https://www.manor.ch/de/shop/beauty/make-up/augen-make-up/kontaktlinsen/b/swati/gesundheit_kontaktlinsen",
+        "https://www.manor.ch/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.manor.ch/de/u/rueckgabebed-seite",
+      "evidence_quote": "Wie verhalte ich mich im Garantiefall? - Manor-Produkte : Garantiefälle werden im Warenhaus an der Kasse der jeweiligen Abteilung abgehandelt.",
+      "quote_verified": true,
+      "answer": "Warranty claims for Manor products are handled at the department's cash register in the store.",
+      "reason": "The excerpt provides a specific process for making a warranty claim for Manor products.",
+      "excerpts": [
+        {
+          "url": "https://www.manor.ch/de/u/agb"
+        },
+        {
+          "url": "https://www.manor.ch/de/u/rueckgabebed-seite"
+        },
+        {
+          "url": "https://www.manor.ch/de/shop/beauty/make-up/augen-make-up/kontaktlinsen/b/swati/gesundheit_kontaktlinsen"
+        },
+        {
+          "url": "https://www.manor.ch/"
+        }
+      ]
+    }
+  ],
+  "name": "Manor"
+}

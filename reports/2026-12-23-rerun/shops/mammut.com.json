@@ -1,0 +1,430 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.mammut.com",
+  "auditedAt": "2026-12-23T13:32:06.171Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.mammut.com/it/en/support",
+      "https://www.mammut.com/it/en/support/contact",
+      "https://www.mammut.com/fr/fr/support",
+      "https://www.mammut.com/fr/fr/support/contact",
+      "https://www.mammut.com/fr/en/support",
+      "https://www.mammut.com/fr/en/support/contact",
+      "https://www.mammut.com/us/en/support",
+      "https://www.mammut.com/us/en/support/contact",
+      "https://www.mammut.com/de/de/support",
+      "https://www.mammut.com/de/de/support/contact",
+      "https://www.mammut.com/it/en/support/product-support",
+      "https://www.mammut.com/it/en/support/size-and-fit-guide",
+      "https://www.mammut.com/it/en/support/conformity-portal",
+      "https://www.mammut.com/it/en/support/snow-safety",
+      "https://www.mammut.com/it/en/support/trail-running-roadshows",
+      "https://www.mammut.com/it/en/returns",
+      "https://www.mammut.com/it/en/support/product-support/registration",
+      "https://www.mammut.com/int/en/support",
+      "https://help.mammut.com/en/category/c1877a",
+      "https://help.mammut.com/en/category/5fc7fa",
+      "https://www.mammut.com/int/en/support/contact?form=repairWarranty"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mammut.com/it/en/returns",
+        "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order",
+        "https://help.mammut.com/en/category/6159ac",
+        "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+        "https://help.mammut.com/en/article/877da9-what-is-our-returns-policy"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mammut.com/it/en/returns",
+      "evidence_quote": "You can return full-priced items within 30 days and discounted items within 14 days of the delivery date.",
+      "quote_verified": true,
+      "answer": "You have 30 days to return full-priced items and 14 days for discounted items.",
+      "reason": "The excerpts clearly state the return periods for both full-priced and discounted items, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.mammut.com/it/en/returns"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/6159ac"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/877da9-what-is-our-returns-policy"
+        }
+      ]
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping",
+        "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order",
+        "https://www.mammut.com/it/en/returns",
+        "https://help.mammut.com/en/article/877da9-what-is-our-returns-policy",
+        "https://help.mammut.com/en/category/6159ac"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping",
+      "evidence_quote": "We will cover the cost of the return only when you use our return label.",
+      "quote_verified": true,
+      "answer": "Returns are free if you use the provided return label.",
+      "reason": "The excerpts clearly state that return shipping costs are covered when using the return label, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order"
+        },
+        {
+          "url": "https://www.mammut.com/it/en/returns"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/877da9-what-is-our-returns-policy"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/6159ac"
+        }
+      ]
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.mammut.com/de/de/support",
+        "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work",
+        "https://www.mammut.com/int/en/support",
+        "https://help.mammut.com/en/article/48e1ed-what-are-the-shipping-costs",
+        "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mammut.com/de/de/support",
+      "evidence_quote": "Ab einem Einkaufswert von €100 ist der Versand kostenlos. Für Bestellungen unter diesem Einkaufswert fallen 3.95 EUR Versandkosten an.",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over €100; otherwise, it costs €3.95.",
+      "reason": "The excerpts provide a clear answer regarding shipping costs and the threshold for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work"
+        },
+        {
+          "url": "https://www.mammut.com/int/en/support"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/48e1ed-what-are-the-shipping-costs"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping"
+        }
+      ]
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://www.mammut.com/de/de/support",
+        "https://www.mammut.com/it/en/returns",
+        "https://help.mammut.com/en/article/57b7d7-can-my-delivery-address-be-different-from-my-billing-address"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+      "evidence_quote": "COUNTRIES ESTIMATED SHIPPING TIME CARRIER/ DHL PARTNER AT Austria 3-5 business days Post.at",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 2-14 business days depending on the destination country.",
+      "reason": "The excerpts provide specific delivery times for various countries, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://www.mammut.com/it/en/returns"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/57b7d7-can-my-delivery-address-be-different-from-my-billing-address"
+        }
+      ]
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.mammut.com/it/en/support/snow-safety",
+        "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://help.mammut.com/en/article/bade68-until-when-should-i-order-to-get-a-delivery-before-christmas",
+        "https://help.mammut.com/en/article/48e1ed-what-are-the-shipping-costs"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+      "evidence_quote": "COUNTRIES ESTIMATED SHIPPING TIME CARRIER/ DHL PARTNER AT Austria 3-5 business days Post.at BE Belgium 3-5 business days BPost BG Bulgaria 5-7 business days DHL - Speedy HR Croatia 5-7 business days Hrvatska pošta CY Cyprus 12-14 business days DHL - Cyprus Post, Turkey Post CZ Czech 3-5 business days PPL DK Denmark 4-6 business days Post Danmark AS EE Estonia 4-6 business days DHL Express GR FI Finland 5-7 business days PostNord FR France 3-5 business days Laposte DE Germany 2-4 business days DHL GR Greece 6-8 business days DHL - DHL Express GR HU Hungary 4-6 business days Magyar Posta IE Ireland 4-6 business days An post IT Italy 3-5 business days Poste Italiane S.p.A. / SDA LV Latvia 5-7 business days SmartPosti LT Lithuania 4-6 business days SmartPosti LU Luxembourg 3-5 business days DHL MT Malta 6-8 business days Malta Post NL The Netherlands 3-5 business days DHL Parcel NL NO Norway 3-5 business days GLS Bring PL Poland 4-6 business days DHL Parcel Poland PT Portugal 5-7 business days DHL eCommerce Portugal / CTT Expresso RO Romania 5-7 business days Cargus SK Slovakia 3-5 business days DHL Parcel Slovensko SI Slovenia 3-5 business days Posta-slovenije ES Spain 4-6 business days DHL Parcel Spain SE Sweden 5-7 business days PostNord CH Switzerland 3-5 business days Swiss Post UK United Kingdom 8-10 business days GLS US United States of America 2-5 business days UPS",
+      "quote_verified": true,
+      "answer": "Mammut delivers to various countries including Austria, Belgium, France, Germany, Italy, Spain, and the UK, among others.",
+      "reason": "The excerpts provide a detailed list of countries Mammut delivers to, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.mammut.com/it/en/support/snow-safety"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/bade68-until-when-should-i-order-to-get-a-delivery-before-christmas"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/48e1ed-what-are-the-shipping-costs"
+        }
+      ]
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted",
+        "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work",
+        "https://help.mammut.com/en/category/7b1ddc",
+        "https://www.mammut.com/de/de/support",
+        "https://www.mammut.com/it/en/returns"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted",
+      "evidence_quote": "Credit cards (incl. VISA, Mastercard, American Express, Visa Electron, and Maestro), PayPal, Pay by invoice, iDEAL, TWINT.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include credit cards, PayPal, invoice via Klarna, iDEAL, and TWINT.",
+      "reason": "The excerpts provide a clear list of accepted payment methods, fulfilling the task requirements.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/7b1ddc"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://www.mammut.com/it/en/returns"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted",
+        "https://help.mammut.com/en/article/348d0b-how-can-i-get-my-invoice",
+        "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work",
+        "https://www.mammut.com/de/de/support",
+        "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted",
+      "evidence_quote": "Pay by invoice: In cooperation with Klarna Bank AB (publ)...",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice through Klarna, typically with a 30-day payment period.",
+      "reason": "The excerpt clearly states that paying by invoice is an option available through Klarna.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/2dcef0-what-payment-methods-are-accepted"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/348d0b-how-can-i-get-my-invoice"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b-do-i-have-to-pay-for-return-shipping"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order",
+        "https://help.mammut.com/en/article/21769a-how-can-i-reach-mammut-s-service-center",
+        "https://help.mammut.com/en/article/348d0b-how-can-i-get-my-invoice",
+        "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work",
+        "https://help.mammut.com/en/category/ab2311"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://help.mammut.com/en/article/21769a-how-can-i-reach-mammut-s-service-center",
+      "evidence_quote": "Contact us here",
+      "quote_verified": true,
+      "answer": "You can reach customer service via the contact links provided on the service center page.",
+      "reason": "The excerpts provide a clear route to contact customer service, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/b13cb2-how-to-return-an-order"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/21769a-how-can-i-reach-mammut-s-service-center"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/348d0b-how-can-i-get-my-invoice"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/ab2311"
+        }
+      ]
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/en/category/c1877a",
+        "https://www.mammut.com/de/de/support",
+        "https://help.mammut.com/en/article/bade68-until-when-should-i-order-to-get-a-delivery-before-christmas",
+        "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work",
+        "https://www.mammut.com/int/en/support"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mammut.com/de/de/support",
+      "evidence_quote": "Mit der Versandbestätigung per E-Mail erhältst du eine Trackingnummer sowie einen Link, um den Status deines Pakets zu verfolgen.",
+      "quote_verified": true,
+      "answer": "You can track your order using the tracking number and link provided in the shipping confirmation email.",
+      "reason": "The excerpts clearly state that a tracking number and link are provided in the shipping confirmation email, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/bade68-until-when-should-i-order-to-get-a-delivery-before-christmas"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/e33463-how-does-the-payment-process-work"
+        },
+        {
+          "url": "https://www.mammut.com/int/en/support"
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/en/category/6e3cda",
+        "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take",
+        "https://www.mammut.com/de/de/support",
+        "https://www.mammut.com/int/en/support",
+        "https://www.mammut.com/de/de/support/contact"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mammut.com/de/de/support",
+      "evidence_quote": "Die Garantiezeit beträgt 30 Monate, bei gewerblichem oder beruflichem Gebrauch 12 Monate.",
+      "quote_verified": true,
+      "answer": "The warranty period is 30 months, or 12 months for commercial use. Claims can be made via the support page.",
+      "reason": "The excerpts provide a clear warranty duration and mention how to make a warranty claim, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/category/6e3cda"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/2ce54c-how-long-does-delivery-take"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support"
+        },
+        {
+          "url": "https://www.mammut.com/int/en/support"
+        },
+        {
+          "url": "https://www.mammut.com/de/de/support/contact"
+        }
+      ]
+    }
+  ],
+  "name": "Mammut"
+}

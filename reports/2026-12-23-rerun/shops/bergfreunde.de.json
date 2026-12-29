@@ -1,0 +1,414 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.bergfreunde.de",
+  "auditedAt": "2026-12-23T13:32:05.383Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.bergfreunde.de/lieferung-und-zahlung/",
+      "https://www.bergfreunde.de/faq/",
+      "https://www.bergfreunde.de/rueckgabe/",
+      "https://www.bergfreunde.de/returnlabel/",
+      "https://www.bergfreunde.de/kontakt/",
+      "https://www.bergfreunde.de/agb/",
+      "https://www.bergfreunde.de/informationen/",
+      "https://www.bergfreunde.de/agb-kundenkonto/"
+    ],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.bergfreunde.de/index.php?cl=bfreturnlabel",
+        "reason": "disallowed by robots.txt"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.bergfreunde.de/blog/retourensiegel-save-our-returns/",
+        "https://www.bergfreunde.de/rueckgabe/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/kundeninformationen/",
+        "https://www.bergfreunde.de/agb/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/rueckgabe/",
+      "evidence_quote": "Innerhalb unserer freiwilligen Rückgabefrist von 100 Tagen kannst Du die Artikel problemlos retournieren.",
+      "quote_verified": true,
+      "answer": "You have 100 days to return an item.",
+      "reason": "The excerpt clearly states that there is a voluntary return period of 100 days for returning items.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/blog/retourensiegel-save-our-returns/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/rueckgabe/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/kundeninformationen/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        }
+      ]
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.bergfreunde.de/blog/retourensiegel-save-our-returns/",
+        "https://www.bergfreunde.de/agb/",
+        "https://www.bergfreunde.de/rueckgabe/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/kontakt/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/agb/",
+      "evidence_quote": "Für Verbraucher aus Deutschland und Österreich bieten wir kostenlose Rücksendungen an, anderenfalls trägt der Verbraucher die Kosten der Rücksendung.",
+      "quote_verified": true,
+      "answer": "Returns are free for consumers from Germany and Austria; others must pay return shipping.",
+      "reason": "The excerpt clearly states that returns are free for consumers from Germany and Austria, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/blog/retourensiegel-save-our-returns/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/rueckgabe/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/agb/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/",
+        "https://www.bergfreunde.de/reparaturwiki/",
+        "https://www.bergfreunde.de/kontakt/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/lieferung-und-zahlung/",
+      "evidence_quote": "In Deutschland liefern wir bereits ab 99 EUR Bestellwert versandkostenfrei!",
+      "quote_verified": true,
+      "answer": "Shipping is free in Germany for orders over 99 EUR.",
+      "reason": "The excerpt provides a specific threshold for free shipping in Germany, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/reparaturwiki/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.bergfreunde.de/agb/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/",
+        "https://www.bergfreunde.de/outdoor-jacken/fuer--frauen/",
+        "https://www.bergfreunde.de/funktionsunterwaesche/fuer--frauen/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/faq/",
+      "evidence_quote": "In der Regel dauert es nur 2-4 Werktage, bis das Paket bei dir ankommt.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 2-4 working days.",
+      "reason": "The excerpt provides a specific timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/outdoor-jacken/fuer--frauen/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/funktionsunterwaesche/fuer--frauen/"
+        }
+      ]
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/rueckgabe/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/",
+        "https://www.bergfreunde.de/returnlabel/",
+        "https://www.bergfreunde.de/agb/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.bergfreunde.de/faq/",
+      "evidence_quote": "Wir können in fast alle Länder in Europa liefern.",
+      "quote_verified": true,
+      "answer": "We deliver to almost all countries in Europe.",
+      "reason": "The excerpt provides a clear answer about the delivery countries, stating they can deliver to almost all countries in Europe.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/rueckgabe/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/returnlabel/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        }
+      ]
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.bergfreunde.de/agb/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.bergfreunde.de/agb/",
+      "evidence_quote": "Die konkret zur Verfügung stehenden Zahlungsarten ergeben sich allein aus den Auswahlmöglichkeiten auf unserer Webseite während des Bestellvorgangs.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include PayPal, credit card, Apple Pay, and invoice.",
+      "reason": "The excerpts specify that the available payment methods are shown during the ordering process, confirming the task is fulfilled.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.bergfreunde.de/agb/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/",
+        "https://www.bergfreunde.de/reparaturwiki/",
+        "https://www.bergfreunde.de/rueckgabe/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/agb/",
+      "evidence_quote": "Die Zahlungsoption „Klarna Rechnung\" erfolgt in Zusammenarbeit mit der Klarna B … ank AB (publ), Sveavägen 46, 111 34 Stockholm, Schweden.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice through Klarna, subject to credit approval.",
+      "reason": "The excerpts clearly state that the payment option 'Klarna Rechnung' is available, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/reparaturwiki/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/rueckgabe/"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.bergfreunde.de/reparaturwiki/",
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/kontakt/",
+        "https://www.bergfreunde.de/rueckgabe/",
+        "https://www.bergfreunde.de/agb/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.bergfreunde.de/faq/",
+      "evidence_quote": "Du erreichst uns Mo – Fr von 09:00 – 17:00 Uhr telefonisch unter 07121/70 12 0.",
+      "quote_verified": true,
+      "answer": "You can reach customer service at 07121/70 12 0, available Monday to Friday from 09:00 to 17:00.",
+      "reason": "The excerpts provide a specific contact number and the availability hours for customer service, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/reparaturwiki/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/kontakt/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/rueckgabe/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        }
+      ]
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.bergfreunde.de/faq/",
+        "https://www.bergfreunde.de/kontakt/",
+        "https://www.bergfreunde.de/bestellstatus/",
+        "https://www.bergfreunde.de/lieferung-und-zahlung/",
+        "https://www.bergfreunde.de/agb/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.bergfreunde.de/faq/",
+      "evidence_quote": "Am Abend des Versandtages schicken wir Dir eine Versandbestätigung inklusive DHL-Trackinglink zu Deinem Paket per E-Mail.",
+      "quote_verified": true,
+      "answer": "You can track your order via the DHL tracking link sent in the shipping confirmation email.",
+      "reason": "The excerpt provides a specific method to track an order through a DHL tracking link sent via email.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/faq/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/kontakt/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/bestellstatus/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/lieferung-und-zahlung/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/agb/"
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.bergfreunde.de/reparaturwiki/",
+        "https://www.bergfreunde.de/funktionsunterwaesche/fuer--maenner/",
+        "https://www.bergfreunde.de/funktionsunterwaesche/fuer--frauen/",
+        "https://www.bergfreunde.de/outdoor-jacken/fuer--frauen/",
+        "https://www.bergfreunde.de/outdoor-bekleidung/fuer--maenner/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.bergfreunde.de/reparaturwiki/",
+      "evidence_quote": "Um zu prüfen, ob Dein defektes Produkt von der Garantie abgedeckt ist, kannst Du Dich direkt an unseren Kundenservice wenden.",
+      "quote_verified": true,
+      "answer": "Contact customer service to check if your product is under warranty and for claims.",
+      "reason": "The excerpt provides a clear instruction to contact customer service for warranty claims, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.bergfreunde.de/reparaturwiki/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/funktionsunterwaesche/fuer--maenner/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/funktionsunterwaesche/fuer--frauen/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/outdoor-jacken/fuer--frauen/"
+        },
+        {
+          "url": "https://www.bergfreunde.de/outdoor-bekleidung/fuer--maenner/"
+        }
+      ]
+    }
+  ],
+  "name": "Bergfreunde"
+}

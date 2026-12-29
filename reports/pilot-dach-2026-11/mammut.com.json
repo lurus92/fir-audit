@@ -1,0 +1,444 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.mammut.com",
+  "auditedAt": "2026-10-22T15:55:17.603Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.mammut.com/ch/de/returns",
+      "https://www.mammut.com/ch/de/support/contact",
+      "https://www.mammut.com/int/en/support/contact",
+      "https://www.mammut.com/ch/de/support/contact?form=repairWarranty",
+      "https://www.mammut.com/ch/de/support"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/en/article/877da9",
+        "https://help.mammut.com/de_ch/article/b13cb2",
+        "https://help.mammut.com/en/category/6159ac",
+        "https://www.mammut.com/ch/de/returns",
+        "https://help.mammut.com/en/article/f9e67b"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/877da9",
+      "evidence_quote": "Artikel zum vollen Preis innerhalb von 30 Tagen, reduzierte Artikel innerhalb von 14 Tagen nach der Lieferung zurücksenden.",
+      "quote_verified": true,
+      "answer": "You have 30 days for full-priced items and 14 days for discounted items to return them.",
+      "reason": "The excerpts clearly state the return periods for both full-priced and discounted items.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/877da9"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/6159ac"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/returns"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/en/article/f9e67b",
+        "https://help.mammut.com/en/article/877da9",
+        "https://help.mammut.com/en/category/6159ac",
+        "https://www.mammut.com/ch/de/returns",
+        "https://help.mammut.com/de_ch/article/b13cb2"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/en/article/877da9",
+      "evidence_quote": "Regular return shipping costs are covered by Mammut.",
+      "quote_verified": true,
+      "answer": "Returns are free if you use the provided return label.",
+      "reason": "The excerpts clearly state that Mammut covers the cost of return shipping when using their return label.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/877da9"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/6159ac"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/returns"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/en/article/f9e67b",
+        "https://help.mammut.com/de_ch/article/b44c04",
+        "https://help.mammut.com/de_ch/article/48e1ed",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://www.mammut.com/ch/de/support"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/48e1ed",
+      "evidence_quote": "Ab einem Einkaufswert von CHF 100 ist der Versand kostenlos. Für Bestellungen unter diesem Einkaufswert werden CHF 5 Versandkosten berechnet.",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over CHF 100; otherwise, it costs CHF 5.",
+      "reason": "The excerpts provide a clear answer regarding shipping costs and the order value for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b44c04"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/48e1ed"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/support"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/4749cf",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://help.mammut.com/de_ch/article/2ce54c",
+        "https://www.mammut.com/ch/de/returns",
+        "https://help.mammut.com/de_ch/article/57b7d7"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/4749cf",
+      "evidence_quote": "Lieferzeit nach dem Versand beträgt in der Regel 3-5 Werktage.",
+      "quote_verified": false,
+      "answer": "Standard delivery takes approximately 3-5 working days after dispatch.",
+      "reason": "The excerpts clearly state the delivery time as 3-5 working days after dispatch, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/4749cf"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/2ce54c"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/returns"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/57b7d7"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Clearly written on the website"
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/2d8d47",
+        "https://help.mammut.com/de_ch/article/5fa869",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://www.mammut.com/ch/de/repair-and-care",
+        "https://help.mammut.com/de_ch/category/7d3bef"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/2d8d47",
+      "evidence_quote": "Mammut.com versendet nur in eine ausgewählte Liste von Ländern: Österreich, Belgien, Tschechien, Kroatien, Dänemark, Estland, Finnland, Frankreich, Deutschland, Ungarn, Irland, Italien, Lettland, Litauen, Luxemburg, Malta, die Niederlande, Norwegen, Polen, Portugal, Rumänien, die Slowakei, Slowenien, Spanien*, Schweden, die Schweiz, das Vereinigte Königreich**, die Vereinigten Staaten von Amerika.",
+      "quote_verified": true,
+      "answer": "Mammut delivers to Austria, Belgium, Czech Republic, Croatia, Denmark, Estonia, Finland, France, Germany, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, UK, USA.",
+      "reason": "The excerpts provide a specific list of countries to which Mammut delivers, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/2d8d47"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/5fa869"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/repair-and-care"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/category/7d3bef"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/2dcef0",
+        "https://help.mammut.com/en/article/877da9",
+        "https://help.mammut.com/de_ch/article/b13cb2",
+        "https://help.mammut.com/de_ch/article/348d0b",
+        "https://www.mammut.com/ch/de/support"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/2dcef0",
+      "evidence_quote": "Kreditkarte (Visa und Mastercard), PayPal, Kauf auf Rechnung",
+      "quote_verified": true,
+      "answer": "Accepted payment methods are credit card (Visa, Mastercard), PayPal, and invoice purchase.",
+      "reason": "The excerpts clearly list the accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/2dcef0"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/877da9"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/348d0b"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/support"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "No idea why the judge didn’t work, the payment methods are clearly listed on the page"
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/2dcef0",
+        "https://help.mammut.com/de_ch/article/348d0b",
+        "https://help.mammut.com/en/article/f9e67b",
+        "https://help.mammut.com/de_ch/article/b13cb2",
+        "https://help.mammut.com/de_ch/article/9db2db"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/2dcef0",
+      "evidence_quote": "Kauf auf Rechnung: In Zusammenarbeit mit Klarna Bank AB ... Die Zahlungsfrist beträgt 30 Tagen ab Versand der Ware.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice (Kauf auf Rechnung) with a payment term of 30 days after shipping.",
+      "reason": "The excerpt clearly states that invoice payment is available and provides specific terms.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/2dcef0"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/348d0b"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/f9e67b"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/9db2db"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/b13cb2",
+        "https://help.mammut.com/de_ch/article/b44c04",
+        "https://help.mammut.com/de_ch/category/ab2311",
+        "https://help.mammut.com/de_ch",
+        "https://help.mammut.com/en/article/877da9"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://help.mammut.com/de_ch/article/b44c04",
+      "evidence_quote": "Wenn du eine Serviceüberprüfung, Reparatur oder Unterstützung benötigst, kontaktiere uns bitte über unser Garantie- & Reparaturformular online ausfüllen.",
+      "quote_verified": true,
+      "answer": "You can reach customer service via the warranty & repair form online.",
+      "reason": "The excerpt provides a specific method to contact customer service, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b44c04"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/category/ab2311"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch"
+        },
+        {
+          "url": "https://help.mammut.com/en/article/877da9"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/4749cf",
+        "https://help.mammut.com/en/category/c1877a",
+        "https://help.mammut.com/de_ch/article/b13cb2",
+        "https://help.mammut.com/de_ch/article/57b7d7",
+        "https://www.mammut.com/ch/de/support"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/4749cf",
+      "evidence_quote": "Sobald wir deine Bestellung versandt haben, erhaltest du eine Versandbestätigung mit einer Sendungsverfolgungsnummer.",
+      "quote_verified": true,
+      "answer": "You can track your order using the tracking number provided in the shipping confirmation email.",
+      "reason": "The excerpt clearly states that a shipping confirmation email with a tracking number will be sent once the order is shipped.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/4749cf"
+        },
+        {
+          "url": "https://help.mammut.com/en/category/c1877a"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/b13cb2"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/57b7d7"
+        },
+        {
+          "url": "https://www.mammut.com/ch/de/support"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://help.mammut.com/de_ch/article/b44c04",
+        "https://help.mammut.com/de_ch/article/7a3bb4",
+        "https://help.mammut.com/de_ch/category/6e3cda",
+        "https://help.mammut.com/de_ch/article/9db2db",
+        "https://help.mammut.com/de_ch/article/8c650d"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://help.mammut.com/de_ch/article/b44c04",
+      "evidence_quote": "Für das Barryvox® gilt ab dem auf dem Kaufbeleg angegebenen Kaufdatum eine 2-jährige Garantie.",
+      "quote_verified": true,
+      "answer": "The warranty for the Barryvox® is 2 years, extendable to 5 years if registered. Claims can be made via an online form.",
+      "reason": "The excerpts provide a clear warranty duration and the process for making a warranty claim, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://help.mammut.com/de_ch/article/b44c04"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/7a3bb4"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/category/6e3cda"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/9db2db"
+        },
+        {
+          "url": "https://help.mammut.com/de_ch/article/8c650d"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 5,
+    "failures_human_confirmed": 0,
+    "failures_total": 0
+  }
+}

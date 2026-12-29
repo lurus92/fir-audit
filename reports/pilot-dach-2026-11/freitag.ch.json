@@ -1,0 +1,30 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.freitag.ch",
+  "auditedAt": "2026-10-22T15:53:17.665Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 0,
+    "servicePages": [],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.freitag.ch/",
+        "reason": "fetch failed"
+      }
+    ]
+  },
+  "access": {
+    "status": "unreachable",
+    "reason": "fetch failed"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": []
+}

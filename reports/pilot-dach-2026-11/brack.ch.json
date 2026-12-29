@@ -1,0 +1,449 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.brack.ch",
+  "auditedAt": "2026-10-22T15:44:19.291Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.brack.ch/kontakt",
+      "https://www.brack.ch/kontakt-kundendienst",
+      "https://www.brack.ch/kontakt/kontaktformular-lieferanten-hersteller",
+      "https://www.brack.ch/zahlungsarten",
+      "https://www.brack.ch/retouren",
+      "https://www.brack.ch/versand",
+      "https://www.brack.ch/informationssicherheit",
+      "https://www.brack.ch/unternehmen/agb",
+      "https://www.brack.ch/kontakt-kundendienst?_lt=de",
+      "https://www.brack.ch/kontakt-kundendienst?_lt=fr",
+      "https://www.brack.ch/fr/contact",
+      "https://www.brack.ch/fr/contact/formulaire-fournisseurs-fabricants",
+      "https://www.brack.ch/fr/contact-service-clientele"
+    ],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.brack.ch/sport-freizeit/wintersport/servicematerial",
+        "reason": "timeout"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 1,
+    "fir": 0.1,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 1,
+        "fir": 0.2
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/reparaturen",
+        "https://www.brack.ch/unternehmen/agb",
+        "https://www.brack.ch/",
+        "https://www.brack.ch/faq"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/retouren",
+      "evidence_quote": "Bis zu 30 Tage Rückgaberecht für deine bestellten Produkte",
+      "quote_verified": true,
+      "answer": "You have up to 30 days to return an item.",
+      "reason": "The excerpt clearly states that there is a 30-day return policy for ordered products.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/reparaturen"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        },
+        {
+          "url": "https://www.brack.ch/"
+        },
+        {
+          "url": "https://www.brack.ch/faq"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/reparaturen",
+        "https://www.brack.ch/zahlungsarten",
+        "https://www.brack.ch/versand",
+        "https://www.brack.ch/unternehmen/agb"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.brack.ch/retouren",
+      "evidence_quote": "Bei Rücksendungen von Bekleidung und Schuhen schenken wir dir die Versandkosten.",
+      "quote_verified": true,
+      "answer": "Returns for clothing and shoes are free of shipping costs.",
+      "reason": "The excerpt clearly states that returns for clothing and shoes do not incur shipping costs, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/reparaturen"
+        },
+        {
+          "url": "https://www.brack.ch/zahlungsarten"
+        },
+        {
+          "url": "https://www.brack.ch/versand"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.brack.ch/versand",
+        "https://www.brack.ch/unternehmen/agb",
+        "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand",
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketbandabroller"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/versand",
+      "evidence_quote": "Versandkosten von CHF 5.90 bei einer Bestellung unter CHF 50.–",
+      "quote_verified": true,
+      "answer": "Shipping costs CHF 5.90 for orders under CHF 50; free shipping for orders of CHF 50 or more.",
+      "reason": "The excerpts provide specific shipping costs and the order value required for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/versand"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        },
+        {
+          "url": "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand"
+        },
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketbandabroller"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.brack.ch/versand",
+        "https://www.brack.ch/unternehmen/agb",
+        "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand",
+        "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketbandabroller",
+        "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketwaage"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.brack.ch/versand",
+      "evidence_quote": "Wenn du vor 20 Uhr bestellst, liefern wir dir in der Regel alle Produkte, die an Lager sind, direkt am nächsten Werktag",
+      "quote_verified": true,
+      "answer": "Standard delivery takes usually one working day if ordered before 20:00.",
+      "reason": "The excerpt clearly states that orders placed before 20:00 are delivered the next working day.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/versand"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        },
+        {
+          "url": "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand"
+        },
+        {
+          "url": "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketbandabroller"
+        },
+        {
+          "url": "https://www.brack.ch/haushalt-wohnen/buero-basteln-papeterie/lager-und-versand/paketwaage"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.brack.ch/zahlungsarten",
+        "https://www.brack.ch/versand",
+        "https://www.brack.ch/",
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/unternehmen/agb"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/unternehmen/agb",
+      "evidence_quote": "Die Lieferung erfolgt nur an Zustelladressen innerhalb der Schweiz und des Fürstentums Liechtenstein.",
+      "quote_verified": true,
+      "answer": "We deliver only within Switzerland and Liechtenstein.",
+      "reason": "The excerpts clearly state the delivery locations, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/zahlungsarten"
+        },
+        {
+          "url": "https://www.brack.ch/versand"
+        },
+        {
+          "url": "https://www.brack.ch/"
+        },
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Relabelled 23 Oct under the restrictive-answer rule: delivery only within Switzerland"
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.brack.ch/zahlungsarten",
+        "https://www.brack.ch/ratenzahlung",
+        "https://www.brack.ch/unternehmen/agb"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/zahlungsarten",
+      "evidence_quote": "Die Zahlungsarten sind abhängig von den bestellten Produkten, der Bonitätsprüfung, der gewählten Abhol- oder Lieferart.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include Apple Pay, credit cards, PayPal, and more, depending on the order specifics.",
+      "reason": "The excerpts provide specific payment methods accepted by the website, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/zahlungsarten"
+        },
+        {
+          "url": "https://www.brack.ch/ratenzahlung"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.brack.ch/zahlungsarten",
+        "https://www.brack.ch/unternehmen/agb",
+        "https://www.brack.ch/ratenzahlung",
+        "https://www.brack.ch/versicherungen",
+        "https://www.brack.ch/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.brack.ch/zahlungsarten",
+      "evidence_quote": "Privat- und Geschäftskunden sowie öffentliche Institutionen werden nach einer Kreditprüfung gegen Rechnung beliefert.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice after a credit check.",
+      "reason": "The excerpt clearly states that private and business customers can be supplied on invoice after a credit check.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/zahlungsarten"
+        },
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        },
+        {
+          "url": "https://www.brack.ch/ratenzahlung"
+        },
+        {
+          "url": "https://www.brack.ch/versicherungen"
+        },
+        {
+          "url": "https://www.brack.ch/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.brack.ch/kontakt-kundendienst",
+        "https://www.brack.ch/kontakt",
+        "https://www.brack.ch/fr/contact-service-clientele",
+        "https://www.brack.ch/fr/contact",
+        "https://www.brack.ch/fr/contact/formulaire-fournisseurs-fabricants"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/kontakt-kundendienst",
+      "evidence_quote": "Unser Kundendienst beantwortet all deine Fragen und ist jeweils von Montag bis Freitag, 8.30–12.00 Uhr und 13.00–17.30 Uhr für dich da!",
+      "quote_verified": true,
+      "answer": "You can reach customer service by phone at 062 889 80 80 or via email at mail@brack.ch. They are available Monday to Friday, 8:30 AM to 5:30 PM.",
+      "reason": "The excerpts provide specific contact details and availability times for customer service, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/kontakt-kundendienst"
+        },
+        {
+          "url": "https://www.brack.ch/kontakt"
+        },
+        {
+          "url": "https://www.brack.ch/fr/contact-service-clientele"
+        },
+        {
+          "url": "https://www.brack.ch/fr/contact"
+        },
+        {
+          "url": "https://www.brack.ch/fr/contact/formulaire-fournisseurs-fabricants"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.brack.ch/versand",
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/reparaturen",
+        "https://www.brack.ch/kontakt",
+        "https://www.brack.ch/zahlungsarten"
+      ],
+      "fulfilled": false,
+      "confidence": 0.5,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide specific information on how to track an order.",
+      "reason": "There is no mention of a tracking method or specific steps to track an order in the provided excerpts.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/versand"
+        },
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/reparaturen"
+        },
+        {
+          "url": "https://www.brack.ch/kontakt"
+        },
+        {
+          "url": "https://www.brack.ch/zahlungsarten"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": ""
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.brack.ch/unternehmen/agb",
+        "https://www.brack.ch/versicherungen",
+        "https://www.brack.ch/reparaturen",
+        "https://www.brack.ch/retouren",
+        "https://www.brack.ch/kontakt"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.brack.ch/unternehmen/agb",
+      "evidence_quote": "Brack AG übernimmt während 2 Jahren nach der Lieferung ... die Garantie für die Mängelfreiheit und die Funktionsfähigkeit des bestellten Produktes.",
+      "quote_verified": false,
+      "answer": "The warranty lasts for 2 years after delivery. To claim, submit a filled repair form and a copy of the invoice.",
+      "reason": "The excerpts provide a clear warranty duration of 2 years and specific instructions for making a warranty claim.",
+      "excerpts": [
+        {
+          "url": "https://www.brack.ch/unternehmen/agb"
+        },
+        {
+          "url": "https://www.brack.ch/versicherungen"
+        },
+        {
+          "url": "https://www.brack.ch/reparaturen"
+        },
+        {
+          "url": "https://www.brack.ch/retouren"
+        },
+        {
+          "url": "https://www.brack.ch/kontakt"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Clearly written on the website"
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 5,
+    "failures_human_confirmed": 1,
+    "failures_total": 1
+  }
+}

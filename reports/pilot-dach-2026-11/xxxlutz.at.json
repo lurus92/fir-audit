@@ -1,0 +1,30 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.xxxlutz.at",
+  "auditedAt": "2026-10-22T16:01:12.806Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 0,
+    "servicePages": [],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.xxxlutz.at/",
+        "reason": "403 text/html; charset=UTF-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "blocked",
+    "reason": "403 text/html; charset=UTF-8"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": []
+}

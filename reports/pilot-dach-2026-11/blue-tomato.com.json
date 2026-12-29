@@ -1,0 +1,470 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.blue-tomato.com",
+  "auditedAt": "2026-10-22T16:03:24.536Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+      "https://www.blue-tomato.com/de-DE/info/",
+      "https://www.blue-tomato.com/de-DE/info/Retouren-000001JN/",
+      "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+      "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/",
+      "https://www.blue-tomato.com/de-DE/info/Kundenkonto-0000AE89/",
+      "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/",
+      "https://www.blue-tomato.com/de-DE/info/Bestellung-0000AE8A/",
+      "https://www.blue-tomato.com/de-DE/info/Zahlung-0000AE8D/",
+      "https://www.blue-tomato.com/de-DE/info/Garantie-0000AFRT/",
+      "https://www.blue-tomato.com/de-DE/info/Kontakt+Customer+Service-0000AF01/",
+      "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/",
+      "https://www.blue-tomato.com/info/-0000010C",
+      "https://www.blue-tomato.com/de-CH/info/Versandarten-0000010B/",
+      "https://www.blue-tomato.com/de-CH/info/",
+      "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+      "https://www.blue-tomato.com/de-CH/info/Zahlungsarten-000000YL/",
+      "https://www.blue-tomato.com/de-DE/info/Lieferzeiten+Verfuegbarkeiten-0000010D/",
+      "https://www.blue-tomato.com/de-DE/info/Kontakt-0000099U/",
+      "https://www.blue-tomato.com/de-DE/info/Unser+Engagement-00005T3U/",
+      "https://www.blue-tomato.com/de-DE/info/Reklamation+und+Herstellergarantie-000001JM/",
+      "https://www.blue-tomato.com/de-DE/account/return/register/",
+      "https://www.blue-tomato.com/de-DE/info/Produkte-0000AE8F/",
+      "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/",
+      "https://www.blue-tomato.com/de-DE/info/Gutscheine-0000AFRS/",
+      "https://www.blue-tomato.com/de-DE/info/Newsletter-0000AE8E/",
+      "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/?cmpscreencustom",
+      "https://www.blue-tomato.com/de-CH/info/Kundenkonto-0000AE89/",
+      "https://www.blue-tomato.com/de-CH/info/Versand+Lieferung-0000AE8B/"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+        "https://www.blue-tomato.com/de-DE/account/return/register/",
+        "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+        "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/",
+        "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+      "evidence_quote": "Innerhalb von 21 Tagen kannst du deine Bestellung retournieren oder umtauschen!",
+      "quote_verified": true,
+      "answer": "You have 21 days to return an item.",
+      "reason": "The excerpt clearly states that items can be returned within 21 days, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/account/return/register/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+        "https://www.blue-tomato.com/de-DE/account/return/register/",
+        "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+        "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+        "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+      "evidence_quote": "Rücksendung Kostenlos für ab CHF 69 Bestellwert (außer Surfboards, SUPs & Sperrige Artikel)",
+      "quote_verified": true,
+      "answer": "Returns are free for orders over CHF 69, except for surfboards and bulky items.",
+      "reason": "The excerpt clearly states that returns are free for orders above a certain value, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/account/return/register/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/",
+        "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/",
+        "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+        "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/",
+        "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+      "evidence_quote": "Standard KOSTEN € 3,90 pro Bestellung. Versandkosten bis 399 €: 49 € 400–800 €: 39 € ab 800 €: 29 €",
+      "quote_verified": true,
+      "answer": "Shipping costs €3.90 per order. Free shipping starts from an order value of €800.",
+      "reason": "The excerpts provide specific shipping costs and the order value for free shipping, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "The judge has not considered page https://www.blue-tomato.com/de-CH/info/Versandarten-0000010B/ where shipping is detailed "
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+        "https://www.blue-tomato.com/de-CH/info/Versand+Lieferung-0000AE8B/",
+        "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/",
+        "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+        "https://www.blue-tomato.com/de-DE/info/Lieferzeiten+Verfuegbarkeiten-0000010D/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+      "evidence_quote": "PAKETLAUFZEIT* 2-4 Werktage ZUSTELLUNG DHL/Deutsche Post",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 2-4 working days.",
+      "reason": "The excerpt clearly states the delivery time for standard shipping as 2-4 working days.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-CH/info/Versand+Lieferung-0000AE8B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Lieferzeiten+Verfuegbarkeiten-0000010D/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/",
+        "https://www.blue-tomato.com/de-CH/shops/",
+        "https://www.blue-tomato.com/de-DE/shops/schweiz/",
+        "https://www.blue-tomato.com/de-DE/shops/deutschland/",
+        "https://www.blue-tomato.com/de-DE/shops/oesterreich/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/",
+      "evidence_quote": "Australien Belgien Bulgarien Kanada China Kroatien Zypern Tschechien Dänemark Estland Finnland Frankreich Deutschland Griechenland Grönland Ungarn Hongkong Island Irland Israel Italien Japan Lettland Litauen Luxemburg Malta Monaco Niederlande Neuseeland Norwegen Österreich Polen Portugal Rumänien Singapur Slowakei Spanien Schweden Schweiz Vereinigte Staaten von Amerika Vereinigte Arabische Emirate Vereinigtes Königreich",
+      "quote_verified": true,
+      "answer": "We deliver to various countries including Germany, Austria, Switzerland, and the USA.",
+      "reason": "The excerpts list multiple countries to which delivery is available, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-CH/shops/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/shops/schweiz/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/shops/deutschland/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/shops/oesterreich/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+        "https://www.blue-tomato.com/de-DE/info/Zahlung-0000AE8D/",
+        "https://www.blue-tomato.com/de-DE/info/Gutscheine-0000AFRS/",
+        "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/",
+        "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+      "evidence_quote": "Die untenstehenden Informationen beziehen sich auf die Zahlungsarten in Deutschland: Apple Pay, PayPal, Kreditkarte, Klarna.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include Apple Pay, PayPal, credit card, and Klarna.",
+      "reason": "The excerpts provide a clear list of accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlung-0000AE8D/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Gutscheine-0000AFRS/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Ruecksendungen+Rueckerstattungen-0000AE8C/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+        "https://www.blue-tomato.com/de-DE/info/Retouren-000001JN/",
+        "https://www.blue-tomato.com/de-DE/info/Zahlung-0000AE8D/",
+        "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/",
+        "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/",
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide information about paying by invoice.",
+      "reason": "The excerpts mention various payment methods but do not specify whether invoice payment is available.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlungsarten-000000YL/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Retouren-000001JN/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Zahlung-0000AE8D/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Montage-0000AF00/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": "You need to open Klarna or Bank Details to understand that you can pay via invoice"
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Kontakt-0000099U/",
+        "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/",
+        "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/",
+        "https://www.blue-tomato.com/de-DE/info/Kontakt+Customer+Service-0000AF01/",
+        "https://www.blue-tomato.com/de-DE/info/Produkte-0000AE8F/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Kontakt-0000099U/",
+      "evidence_quote": "Customer Service Erreichbarkeit: Montag - Freitag: 08:00 Uhr - 18:00 Uhr",
+      "quote_verified": true,
+      "answer": "You can reach customer service via phone, email, or live chat. They are available Monday to Friday from 08:00 to 18:00.",
+      "reason": "The excerpts provide specific contact methods and the exact availability times for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Kontakt-0000099U/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Kontakt+Customer+Service-0000AF01/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Produkte-0000AE8F/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/",
+        "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/",
+        "https://www.blue-tomato.com/info/-0000010C",
+        "https://www.blue-tomato.com/de-DE/info/Bestellung-0000AE8A/",
+        "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/",
+      "evidence_quote": "Hier findest du dann auch gleich das Paket-Tracking bzw. einen Link zur Sendungsverfolgung.",
+      "quote_verified": true,
+      "answer": "You can track your order status in your customer account or via the tracking link provided after shipment.",
+      "reason": "The excerpts provide a clear method to track orders through the customer account and a tracking link.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versandarten-0000010B/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/info/-0000010C"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Bestellung-0000AE8A/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-CH/info/Retouren-000001JN/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.blue-tomato.com/de-DE/info/Reklamation+und+Herstellergarantie-000001JM/",
+        "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/",
+        "https://www.blue-tomato.com/de-DE/info/Garantie-0000AFRT/",
+        "https://www.blue-tomato.com/de-DE/info/Kundenkonto-0000AE89/",
+        "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.blue-tomato.com/de-DE/info/Garantie-0000AFRT/",
+      "evidence_quote": "Ja, für alle Produkte gibt es eine 2-jährige Garantie.",
+      "quote_verified": true,
+      "answer": "The warranty is 2 years. To claim, contact customer service with photos and a description of the defect.",
+      "reason": "The excerpts provide a clear warranty duration of 2 years and instructions for making a warranty claim.",
+      "excerpts": [
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Reklamation+und+Herstellergarantie-000001JM/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Datenschutzerklaerung-00000ENS/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Garantie-0000AFRT/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Kundenkonto-0000AE89/"
+        },
+        {
+          "url": "https://www.blue-tomato.com/de-DE/info/Versand+Lieferung-0000AE8B/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 7,
+    "failures_human_confirmed": 0,
+    "failures_total": 0
+  }
+}

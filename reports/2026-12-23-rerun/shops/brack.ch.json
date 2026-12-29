@@ -1,0 +1,31 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.brack.ch",
+  "auditedAt": "2026-12-23T13:32:18.530Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 0,
+    "servicePages": [],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.brack.ch/",
+        "reason": "timeout"
+      }
+    ]
+  },
+  "access": {
+    "status": "unreachable",
+    "reason": "timeout"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": [],
+  "name": "Brack.ch"
+}

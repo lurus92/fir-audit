@@ -1,0 +1,484 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.ochsnersport.ch",
+  "auditedAt": "2026-10-22T15:48:44.724Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.ochsnersport.ch/faq",
+      "https://www.ochsnersport.ch/versand-lieferung",
+      "https://www.ochsnersport.ch/retouren",
+      "https://www.ochsnersport.ch/de-ch/retouren",
+      "https://www.ochsnersport.ch/de-ch/versand-lieferung",
+      "https://www.ochsnersport.ch/zahlungsmoeglichkeiten",
+      "https://www.ochsnersport.ch/contact",
+      "https://www.ochsnersport.ch/de-ch/zahlungsmoeglichkeiten",
+      "https://www.ochsnersport.ch/de-ch/contact",
+      "https://www.ochsnersport.ch/services",
+      "https://www.ochsnersport.ch/agb",
+      "https://www.ochsnersport.ch/fr-ch/services",
+      "https://www.ochsnersport.ch/fr-ch/contact",
+      "https://www.ochsnersport.ch/de-ch/agb",
+      "https://www.ochsnersport.ch/de-ch/services",
+      "https://www.ochsnersport.ch/fr-ch/serviceski",
+      "https://www.ochsnersport.ch/fr-ch/servicebike",
+      "https://www.ochsnersport.ch/fr-ch/service-de-cordage",
+      "https://www.ochsnersport.ch/fr-ch/faq"
+    ],
+    "pagesSkipped": 8,
+    "skipped": [
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/service-produkt-lieferkosten-ii-couleur-non-definie-135",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/de-ch/faq",
+        "reason": "503 text/plain"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/contact",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/sportcast-schweiz",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/services",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/serviceski",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/servicebike",
+        "reason": "404 text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.ochsnersport.ch/fr-ch/p/faq",
+        "reason": "404 text/html; charset=utf-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/retouren",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/agb",
+      "evidence_quote": "Der Kunde kann seine Warenbestellung ohne Begründung durch Rückgabe der bestellten Ware widerrufen. Der Widerruf durch Rückgabe hat spätestens bis zum Ablauf von 30 Tagen seit Auslieferung der Ware an den Kunden zu erfolgen.",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item after delivery.",
+      "reason": "The excerpts clearly state that returns must be made within 30 days of delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/retouren"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/retouren",
+        "https://www.ochsnersport.ch/bikeservice"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/agb",
+      "evidence_quote": "Die Rücksendung erfolgt auf Kosten und Risiko des Kunden.",
+      "quote_verified": true,
+      "answer": "Returns are not free; customers must pay for return shipping.",
+      "reason": "The excerpt clearly states that returns are at the customer's cost, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/retouren"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/bikeservice"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.ochsnersport.ch/versand-lieferung",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/bikeservice",
+        "https://www.ochsnersport.ch/retouren"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/versand-lieferung",
+      "evidence_quote": "Die Versandkosten für Kleinteile und Sperrgut-Artikel sind kostenlos.",
+      "quote_verified": true,
+      "answer": "Shipping costs for small items are free. For large items, costs vary. Check the site for details.",
+      "reason": "The excerpts clearly state that shipping costs for small items are free, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/versand-lieferung"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/bikeservice"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/retouren"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.ochsnersport.ch/versand-lieferung",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/versand-lieferung",
+      "evidence_quote": "Montag bis Freitag: Bestellungen, welche bis 17.00 Uhr bei uns eingehen, werden am selben Tag verschickt und du erhältst diese bereits am darauffolgenden Tag.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes one day if ordered by 5 PM on weekdays.",
+      "reason": "The excerpt provides a clear timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/versand-lieferung"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.ochsnersport.ch/sportcast-schweiz",
+        "https://www.ochsnersport.ch/",
+        "https://www.ochsnersport.ch/exklusivmarke-stoke",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/versand-lieferung"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/versand-lieferung",
+      "evidence_quote": "Lieferungen sind nur an Lieferadressen in der Schweiz und Liechtenstein möglich.",
+      "quote_verified": true,
+      "answer": "We deliver only within Switzerland and Liechtenstein.",
+      "reason": "The excerpts clearly state that deliveries are only possible to addresses in Switzerland and Liechtenstein.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/sportcast-schweiz"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/exklusivmarke-stoke"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/versand-lieferung"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": "Relabelled 23 Oct under the restrictive-answer rule: delivery only to CH and FL"
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.ochsnersport.ch/zahlungsmoeglichkeiten",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/fr-ch/p/deuter-aircontact-core5010-l-sac-a-dos-de-randonnee-bleu-50758"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/zahlungsmoeglichkeiten",
+      "evidence_quote": "Wir akzeptieren folgende Kreditkarten: Mastercard Visa",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include Mastercard, Visa, Klarna, and TWINT.",
+      "reason": "The excerpts provide specific payment methods accepted by the website, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/fr-ch/p/deuter-aircontact-core5010-l-sac-a-dos-de-randonnee-bleu-50758"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/versand-lieferung",
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/agb",
+      "evidence_quote": "Kauf auf Rechnung durch die Klarna Bank AB angeboten werden.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice through Klarna, subject to a credit check.",
+      "reason": "The excerpts clearly state that invoice payment is offered through Klarna, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/versand-lieferung"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.ochsnersport.ch/contact",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/fr-ch/services",
+        "https://www.ochsnersport.ch/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/contact",
+      "evidence_quote": "Service-Hotline +41 43 588 29 70 Mo. - Fr. 08:00 bis 20:00 Uhr Sa. 09:00 bis 18:00 Uhr",
+      "quote_verified": true,
+      "answer": "You can reach customer service at +41 43 588 29 70, available Mon-Fri 08:00-20:00 and Sat 09:00-18:00.",
+      "reason": "The excerpts provide a specific contact number and the exact availability times for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/contact"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/fr-ch/services"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.ochsnersport.ch/faq",
+        "https://www.ochsnersport.ch/retouren",
+        "https://www.ochsnersport.ch/de-ch/klarna",
+        "https://www.ochsnersport.ch/versand-lieferung",
+        "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.ochsnersport.ch/faq",
+      "evidence_quote": "Nutze auch die Sendungsverfolgung im Versandbestätigungs-Mail, um dich zu informieren.",
+      "quote_verified": true,
+      "answer": "You can track your order using the tracking link in the shipping confirmation email.",
+      "reason": "The excerpts provide a clear method to track orders via the shipping confirmation email.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/retouren"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/de-ch/klarna"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/versand-lieferung"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/zahlungsmoeglichkeiten"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.ochsnersport.ch/agb",
+        "https://www.ochsnersport.ch/fr-ch/faq",
+        "https://www.ochsnersport.ch/retouren"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.ochsnersport.ch/agb",
+      "evidence_quote": "OCHSNER SPORT übernimmt die Gewährleistung für Mängelfreiheit der bestellten Ware während einer Frist von 2 Jahren.",
+      "quote_verified": true,
+      "answer": "The warranty lasts for 2 years. To claim it, visit a store with the item and proof of purchase.",
+      "reason": "The excerpts provide a clear warranty duration of 2 years and instructions for making a warranty claim.",
+      "excerpts": [
+        {
+          "url": "https://www.ochsnersport.ch/agb"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/fr-ch/faq"
+        },
+        {
+          "url": "https://www.ochsnersport.ch/retouren"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 6,
+    "failures_human_confirmed": 0,
+    "failures_total": 0
+  }
+}

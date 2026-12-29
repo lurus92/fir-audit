@@ -5,8 +5,9 @@
 import { cleanHtml, extractTitle, extractLinks } from './html.js';
 import { fetchRobots, isAllowed } from './robots.js';
 import { sitemapUrls } from './sitemap.js';
+import { localeKey } from './retrieve.js';
 
-export const USER_AGENT = 'fir-audit/0.1 (+https://github.com/lurus92/fir-audit)';
+export const USER_AGENT = 'fir-audit/0.1 (+https://lrusso.it/fir/method/)';
 const SKIP_EXT = /\.(pdf|jpe?g|png|gif|svg|webp|avif|zip|mp4|mp3|css|js|json|xml|ico|woff2?)(\?|$)/i;
 const SERVICE_TERMS = ['hilfe', 'help', 'service', 'kundenservice', 'kundendienst', 'faq', 'support', 'kontakt', 'contact', 'policies', 'policy', 'agb', 'fragen', 'info'];
 // A crawled page that looks like help, policy or service content.
@@ -16,7 +17,7 @@ const SERVICE_TERMS = ['hilfe', 'help', 'service', 'kundenservice', 'kundendiens
 const SERVICE_TERMS_RE = '(hilfe|help|service|faq|support|kontakt|contact|polic|agb|versand|liefer|zahlung|payment|shipping|delivery|return|retour|rückgabe|rueckgabe|garantie|warranty|kundenservice|kundendienst|customer-service|info)';
 export const SERVICE_PAGE = new RegExp(`(^|/)${SERVICE_TERMS_RE}`, 'i');
 const SERVICE_TITLE = /^(hilfe|help|faq|kontakt|contact|versand|lieferung|zahlung|rückgabe|retoure|garantie|kundenservice|customer service|shipping|returns|payment)/i;
-const NOT_SERVICE = /(^|\/)(stor(y|ies)|blog|magazin|news|journal|jobs?|karriere|career|stellen)(\/|$)|privacy|datenschutz|cookie|impressum|legal-notice/i;
+const NOT_SERVICE = /(^|\/)(products?|produkte?|p|stor(y|ies)|blog|magazin|news|journal|jobs?|karriere|career|stellen)(\/|$)|privacy|datenschutz|cookie|impressum|legal-notice/i;
 export function isServicePage(page) {
   let path = page.url;
   try { path = decodeURIComponent(new URL(page.url).pathname); } catch {}
@@ -51,7 +52,12 @@ export function linkScore(link, url, keywords) {
   try { path = decodeURIComponent(url.pathname).toLowerCase(); } catch { path = url.pathname.toLowerCase(); }
   const text = (link.text || '').toLowerCase();
   let s = keywords.reduce((n, k) => n + (text.includes(k) ? 2 : 0) + (path.includes(k) ? 1 : 0), 0);
-  if (SERVICE_TERMS.some((t) => path.includes(t) || text.includes(t))) s += 2;
+  // Service terms must start a path segment, as in isServicePage. Matching them
+  // anywhere sent the whole budget to product slugs like "/erste-hilfe-set" and
+  // "/schwimmhilfe" on bergfreunde.de (Oct 2026 pilot; corrected 23 Dec 2026).
+  if (NOT_SERVICE.test(path)) s -= 4;
+  else if (SERVICE_PAGE.test(path)) s += 6;                // /faq, /rueckgabe, /lieferung-und-zahlung
+  else if (SERVICE_TERMS.some((t) => new RegExp(`(^|[^a-zäöüß-])${t}([^a-zäöüß-]|$)`).test(text))) s += 2;
   if (url.search) s -= 2;                                  // filters, searches, language variants
   if (/\d{6,}/.test(path) || path.length > 80) s -= 3;     // product pages
   if (path.split('/').filter(Boolean).length > 3) s -= 1;  // deep category trees
@@ -89,6 +95,7 @@ export async function crawl(startUrl, { maxPages = 40, keywords = [], delayMs = 
   }
   const pages = [];
   const skipped = [];
+  const seenLocales = new Set(queue.map((l) => localeKey(l.href)));
 
   while (queue.length && pages.length < maxPages) {
     queue.sort((a, b) => b.score - a.score);
@@ -114,7 +121,10 @@ export async function crawl(startUrl, { maxPages = 40, keywords = [], delayMs = 
 
     for (const link of rankLinks(extractLinks(html, href), keywords, seen, start.host)) {
       seen.add(link.key);
-      queue.push(link);
+      // The same page in another language or country version waits behind new pages.
+      const loc = localeKey(link.key);
+      queue.push(seenLocales.has(loc) ? { ...link, score: link.score - 10 } : link);
+      seenLocales.add(loc);
     }
     if (queue.length && pages.length < maxPages && delay) await sleep(delay);
   }

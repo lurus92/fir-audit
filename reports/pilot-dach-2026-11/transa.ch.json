@@ -1,0 +1,469 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.transa.ch",
+  "auditedAt": "2026-10-22T15:50:40.720Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "https://www.transa.ch/de/faq/retouren/",
+      "https://www.transa.ch/de/faq/zahlungsarten/",
+      "https://www.transa.ch/de/kontakt/",
+      "https://www.transa.ch/de/services/reparatur/",
+      "https://www.transa.ch/de/services/",
+      "https://www.transa.ch/de/faq/transacard/",
+      "https://www.transa.ch/de/faq/",
+      "https://www.transa.ch/de/faq/click-reserve/",
+      "https://www.transa.ch/de/faq/gutscheine-aktionen/",
+      "https://www.transa.ch/de/faq/verfuegbarkeit-reservation/",
+      "https://www.transa.ch/de/faq/geschenkkarte/",
+      "https://www.transa.ch/de/faq/sortiment-transa/",
+      "https://www.transa.ch/de/services/pflege/",
+      "https://www.transa.ch/de/services/campingausruestung-mieten/",
+      "https://www.transa.ch/de/services/kletterausruestung-mieten/",
+      "https://www.transa.ch/de/services/wintersportausruestung-mieten/",
+      "https://www.transa.ch/de/services/weitere-ausruestung-mieten/",
+      "https://www.transa.ch/de/services/skiservice/",
+      "https://www.transa.ch/de/services/skischuh-anpassen/",
+      "https://www.transa.ch/de/services/lvs-update/",
+      "https://www.transa.ch/de/services/personal-shopping/",
+      "https://www.transa.ch/de/agb/",
+      "https://www.transa.ch/services/",
+      "https://www.transa.ch/de/services/secondhand/",
+      "http://www.transa.ch/de/faq",
+      "http://www.transa.ch/de/faq/retouren/",
+      "http://www.transa.ch/de/faq/zahlungsarten/",
+      "http://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "http://www.transa.ch/de/kontakt/"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 0,
+    "fir": 0,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/zahlungsarten/",
+        "https://www.transa.ch/de/services/campingausruestung-mieten/",
+        "https://www.transa.ch/de/services/kletterausruestung-mieten/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/retouren/",
+      "evidence_quote": "Dann kannst du ihn innerhalb von 14 Tagen an uns zurücksenden",
+      "quote_verified": true,
+      "answer": "You have 14 days to return an item.",
+      "reason": "The excerpt clearly states that items can be returned within 14 days, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/zahlungsarten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/services/campingausruestung-mieten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/services/kletterausruestung-mieten/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/",
+        "https://www.transa.ch/de/faq/zahlungsarten/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.transa.ch/de/faq/retouren/",
+      "evidence_quote": "Kosten und Gefahr der Rücksendung trägt dabei der Kunde.",
+      "quote_verified": true,
+      "answer": "Returns are not free; the customer bears the cost of return shipping.",
+      "reason": "The excerpt clearly states that the customer is responsible for the costs and risks of return shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/zahlungsarten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.transa.ch/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+        "https://www.transa.ch/de/faq/transacard/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "evidence_quote": "Kostenloser Versand ab CHF 99 (Mit der TransaCard immer kostenlos)",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over CHF 99. With TransaCard, shipping is always free.",
+      "reason": "The excerpts clearly state the conditions for free shipping, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/transacard/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/faq/click-reserve/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "evidence_quote": "In der Regel gelingt uns das in zwei bis drei Werktagen.",
+      "quote_verified": true,
+      "answer": "Standard delivery takes usually two to three working days.",
+      "reason": "The excerpt provides a specific timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/click-reserve/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.transa.ch/de/blog/reisen/reiseapotheke-erste-hilfe-set/",
+        "https://www.transa.ch/de/ueber-transa/partner-sponsoring/international-ocean-film-tour/",
+        "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+        "https://www.transa.ch/",
+        "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "evidence_quote": "Nein, wir versenden ausschliesslich Bestellungen innerhalb der Schweiz und Liechtenstein.",
+      "quote_verified": true,
+      "answer": "We deliver exclusively within Switzerland and Liechtenstein.",
+      "reason": "The excerpt clearly states the delivery countries, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/blog/reisen/reiseapotheke-erste-hilfe-set/"
+        },
+        {
+          "url": "https://www.transa.ch/de/ueber-transa/partner-sponsoring/international-ocean-film-tour/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+        },
+        {
+          "url": "https://www.transa.ch/"
+        },
+        {
+          "url": "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/zahlungsarten/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/faq/geschenkkarte/",
+        "https://www.transa.ch/de/faq/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/zahlungsarten/",
+      "evidence_quote": "Egal ob Kreditkarte, Rechnung oder Twint – du findest hier alles in der Übersicht.",
+      "quote_verified": true,
+      "answer": "Accepted payment methods include credit card, invoice, and Twint.",
+      "reason": "The excerpts provide specific payment methods accepted by the website, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/zahlungsarten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/geschenkkarte/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.transa.ch/de/faq/zahlungsarten/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/geschenkkarte/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/faq/transacard/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/zahlungsarten/",
+      "evidence_quote": "Rechnung Bestelle bequem auf Rechnung und begleiche den Betrag innerhalb von 10 Tagen nach Erhalt der Rechnung.",
+      "quote_verified": true,
+      "answer": "Yes, you can pay by invoice if you meet certain conditions.",
+      "reason": "The excerpt clearly states that you can order on invoice and provides details about the payment terms.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/faq/zahlungsarten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/geschenkkarte/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/transacard/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.transa.ch/de/beratung/produktberatung-erste-hilfe-set/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/erste-hilfe-sets/",
+        "https://www.transa.ch/de/events/erste-hilfe-kurs-draussen/",
+        "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/faq/retouren/",
+      "evidence_quote": "wende dich an unseren Kundenservice via Chat per Mail an info@transa.ch oder telefonisch unter 0848 0848 11.",
+      "quote_verified": true,
+      "answer": "You can reach customer service via email at info@transa.ch or by phone at 0848 0848 11.",
+      "reason": "The excerpts provide a clear contact method for customer service, including email and phone number.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/beratung/produktberatung-erste-hilfe-set/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/erste-hilfe-sets/"
+        },
+        {
+          "url": "https://www.transa.ch/de/events/erste-hilfe-kurs-draussen/"
+        },
+        {
+          "url": "https://www.transa.ch/de/c/ausruestung/hygiene-erste-hilfe/"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/faq/zahlungsarten/",
+        "https://www.transa.ch/de/faq/geschenkkarte/"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/",
+      "evidence_quote": "Sobald dein Paket unser Lager verlässt, teilen wir dir zudem die Post-Tracking-Nummer mit. Damit kannst du deine Sendung online verfolgen.",
+      "quote_verified": true,
+      "answer": "You can track your order using the tracking number provided via email once your package leaves the warehouse.",
+      "reason": "The excerpt provides a clear method to track the order using a tracking number sent via email.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/faq/bestellung-lieferfrist/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/zahlungsarten/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/geschenkkarte/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.transa.ch/de/services/reparatur/",
+        "https://www.transa.ch/de/faq/retouren/",
+        "https://www.transa.ch/de/agb/",
+        "https://www.transa.ch/de/stores/transa-reparatur-werkstatt/",
+        "https://www.transa.ch/de/services/"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.transa.ch/de/services/reparatur/",
+      "evidence_quote": "Auf alle Produkte, die du bei uns gekauft hast, gewähren wir dir die gesetzlichen zwei Jahre Garantie.",
+      "quote_verified": true,
+      "answer": "The warranty is two years for products purchased from Transa.",
+      "reason": "The excerpt clearly states the warranty duration as two years for products purchased, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.transa.ch/de/services/reparatur/"
+        },
+        {
+          "url": "https://www.transa.ch/de/faq/retouren/"
+        },
+        {
+          "url": "https://www.transa.ch/de/agb/"
+        },
+        {
+          "url": "https://www.transa.ch/de/stores/transa-reparatur-werkstatt/"
+        },
+        {
+          "url": "https://www.transa.ch/de/services/"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 5,
+    "failures_human_confirmed": 0,
+    "failures_total": 0
+  }
+}

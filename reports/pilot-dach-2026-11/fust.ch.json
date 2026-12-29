@@ -1,0 +1,30 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.fust.ch",
+  "auditedAt": "2026-10-22T15:44:57.334Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 0,
+    "servicePages": [],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.fust.ch/",
+        "reason": "403 text/html;charset=utf-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "blocked",
+    "reason": "403 text/html;charset=utf-8"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": []
+}

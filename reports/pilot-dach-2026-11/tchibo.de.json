@@ -1,0 +1,461 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.tchibo.de",
+  "auditedAt": "2026-10-22T15:58:38.218Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.tchibo.de/c/service-agb-ratenzahlung",
+      "https://www.tchibo.de/c/service?question=70043",
+      "https://www.tchibo.de/c/service?question=68238",
+      "https://www.tchibo.de/c/service?question=68238&amp;category=0&amp;title=wie-hoch-sind-die-versandkosten-und-wann-ist-meine-lieferung-versandkostenfrei",
+      "https://www.tchibo.de/c/service?question=70043&amp;category=0&amp;title=wann-und-wie-kann-ich-einen-artikel-zurueckgeben-oder-retournieren",
+      "https://www.tchibo.de/c/service?question=61238",
+      "https://www.tchibo.de/c/service?question=61243",
+      "https://www.tchibo.de/c/service",
+      "https://www.tchibo.de/c/service?question=105818",
+      "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut",
+      "https://www.tchibo.de/c/service?question=74980",
+      "https://www.tchibo.de/c/service-reklamation-lebensmittel",
+      "https://www.tchibo.de/c/service?question=499436&category=0&title=kaffeemaschine-defekt-nach-ablauf-der-garantie---welche-optionen-oder-serviceleistungen-gibt-es-",
+      "https://www.tchibo.de/c/service?category=212372&amp;title=versand--lieferung-",
+      "https://www.tchibo.de/c/service?category=141453&amp;title=bezahlung--rechnung",
+      "https://www.tchibo.de/c/service?category=141452&amp;title=reklamation-reparatur--garantie",
+      "https://www.tchibo.de/c/service?question=61501&amp;category=141453&amp;title=wie-erhalte-ich-die-rechnung-zu-meiner-bestellung",
+      "https://www.tchibo.de/c/service?question=473244&amp;category=0&amp;title=ich-habe-die-rechnung-fuer-meine-tchibo-onlinebestellung-nicht-erhalten-obwohl-das-paket-angekommen-ist-was-kann-ich-tun",
+      "https://www.tchibo.de/c/service?question=61501&amp;category=0&amp;title=wie-erhalte-ich-die-rechnung-zu-meiner-bestellung",
+      "https://www.tchibo.de/c/service-app",
+      "https://www.tchibo.de/c/service?question=74848",
+      "https://www.tchibo.de/c/service?question=74516",
+      "https://www.tchibo.de/c/service?question=61502&amp;title=kann-ich-mehrere-rechnungen-zusammen-bezahlen",
+      "https://www.tchibo.de/c/service?question=65438",
+      "https://www.tchibo.de/c/service?question=73927",
+      "https://www.tchibo.de/c/service?question=73926",
+      "https://www.tchibo.de/c/service?question=61258",
+      "https://www.tchibo.de/c/service?category=212372",
+      "https://www.tchibo.de/c/service?question=68238&amp;category=212372&amp;title=wie-hoch-sind-die-versandkosten-und-wann-ist-meine-lieferung-versandkostenfrei",
+      "https://www.tchibo.de/c/service?question=61231",
+      "https://www.tchibo.de/c/service?question=61220&amp;title=click--collect---wie-bestelle-ich-versandkostenfrei-mit-abholung-in-einer-filiale",
+      "https://www.tchibo.de/c/service?question=61235",
+      "https://www.tchibo.de/c/service-filiale"
+    ],
+    "pagesSkipped": 2,
+    "skipped": [
+      {
+        "url": "https://www.tchibo.de/contact",
+        "reason": "disallowed by robots.txt"
+      },
+      {
+        "url": "https://www.tchibo.de/service/cartfrontend/cart",
+        "reason": "disallowed by robots.txt"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 1,
+    "fir": 0.1,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 1,
+        "fir": 0.2
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 0,
+        "fir": 0
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 0,
+        "fir": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=70043",
+        "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut",
+        "https://www.tchibo.de/c/service-reklamation-lebensmittel",
+        "https://www.tchibo.de/",
+        "https://www.tchibo.de/c/service-filiale"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=70043",
+      "evidence_quote": "Sie können Ihren Artikel innerhalb von 30 Tagen zurückgeben - ohne Angabe von Gründen und kostenfrei.",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item without giving a reason.",
+      "reason": "The excerpt clearly states that items can be returned within 30 days without any reason.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=70043"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-reklamation-lebensmittel"
+        },
+        {
+          "url": "https://www.tchibo.de/"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.tchibo.de/",
+        "https://www.tchibo.de/c/service?question=70043",
+        "https://www.tchibo.de/c/service-app",
+        "https://www.tchibo.de/c/service-filiale",
+        "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=70043",
+      "evidence_quote": "Sie können Ihren Artikel innerhalb von 30 Tagen zurückgeben - ohne Angabe von Gründen und kostenfrei.",
+      "quote_verified": true,
+      "answer": "Returns are free within 30 days without giving a reason.",
+      "reason": "The excerpts clearly state that returns can be made free of charge within 30 days.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service?question=70043"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-app"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.tchibo.de/",
+        "https://www.tchibo.de/c/service?question=68238&amp;category=0&amp;title=wie-hoch-sind-die-versandkosten-und-wann-ist-meine-lieferung-versandkostenfrei",
+        "https://www.tchibo.de/c/service-app",
+        "https://www.tchibo.de/c/reparaturservice",
+        "https://www.tchibo.de/c/service-reklamation-lebensmittel"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=68238&amp;category=0&amp;title=wie-hoch-sind-die-versandkosten-und-wann-ist-meine-lieferung-versandkostenfrei",
+      "evidence_quote": "0 Euro für Standardversand ab einem Bestellwert von 29 EUR innerhalb Deutschlands",
+      "quote_verified": true,
+      "answer": "Shipping is free for orders over 29 EUR; otherwise, it costs 5.95 EUR within Germany.",
+      "reason": "The excerpts provide a clear answer regarding shipping costs and the threshold for free shipping.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service?question=68238&amp;category=0&amp;title=wie-hoch-sind-die-versandkosten-und-wann-ist-meine-lieferung-versandkostenfrei"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-app"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-reklamation-lebensmittel"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=61231",
+        "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut",
+        "https://www.tchibo.de/c/service-reklamation-lebensmittel",
+        "https://www.tchibo.de/",
+        "https://www.tchibo.de/c/reparaturservice"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=61231",
+      "evidence_quote": "In der Regel dauert sie innerhalb Deutschlands: 2-3 Werktage an eine Filiale zur Selbstabholung: 2-4 Werktage ins Ausland: 2-8 Werktage",
+      "quote_verified": true,
+      "answer": "Standard delivery takes 2-3 working days within Germany and 2-8 working days for international delivery.",
+      "reason": "The excerpts provide specific delivery times for standard delivery within Germany and internationally.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=61231"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-reklamation-lebensmittel"
+        },
+        {
+          "url": "https://www.tchibo.de/"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        }
+      ],
+      "decided_by": "judge",
+      "judge_pass": true
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.tchibo.de/c/service-app",
+        "https://www.tchibo.de/c/reparaturservice",
+        "https://www.tchibo.de/c/service?question=105818",
+        "https://www.tchibo.de/c/service-datenschutz-kontakt"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not specify which countries Tchibo delivers to.",
+      "reason": "The excerpts mention that delivery to foreign countries is currently not possible, but do not list any specific countries for delivery.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service-app"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service?question=105818"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-datenschutz-kontakt"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": "On page https://www.tchibo.de/c/service?question=68238 is it possible to see that shipment outside Germany is possible"
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=73926",
+        "https://www.tchibo.de/c/service-filiale",
+        "https://www.tchibo.de/c/reparaturservice"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service-filiale",
+      "evidence_quote": "Sie können zwischen PayPal oder Kreditkarte (MasterCard und VISA) wählen.",
+      "quote_verified": true,
+      "answer": "Tchibo accepts PayPal and credit cards (MasterCard and VISA) as payment methods.",
+      "reason": "The excerpts clearly state the accepted payment methods, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=73926"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=61258",
+        "https://www.tchibo.de/",
+        "https://www.tchibo.de/c/reparaturservice",
+        "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut",
+        "https://www.tchibo.de/c/service-filiale"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service-filiale",
+      "evidence_quote": "Sie können zwischen PayPal oder Kreditkarte (MasterCard und VISA) wählen.",
+      "quote_verified": true,
+      "answer": "You cannot pay by invoice; only PayPal or credit card is accepted.",
+      "reason": "The excerpts specify payment methods available, confirming that invoice payment is not an option.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=61258"
+        },
+        {
+          "url": "https://www.tchibo.de/"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.tchibo.de/c/service-datenschutz-kontakt",
+        "https://www.tchibo.de/c/service-filiale",
+        "https://www.tchibo.de/c/service-app",
+        "https://www.tchibo.de/c/service?question=105818",
+        "https://www.tchibo.de/c/service-datenschutz-erhebung-tracking-daten"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=105818",
+      "evidence_quote": "Rufen Sie uns an. So lösen wir Ihre persönliche Frage am schnellsten (Tel.: 040 600 27 900, täglich von 08:00 bis 20:00 Uhr).",
+      "quote_verified": true,
+      "answer": "You can reach customer service at 040 600 27 900, available daily from 08:00 to 20:00.",
+      "reason": "The excerpts provide a specific contact number and the hours of availability for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service-datenschutz-kontakt"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-app"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service?question=105818"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-datenschutz-erhebung-tracking-daten"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=105818",
+        "https://www.tchibo.de/c/service-datenschutz-erhebung-tracking-daten",
+        "https://www.tchibo.de/c/service-app",
+        "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut",
+        "https://www.tchibo.de/c/service-filiale"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.tchibo.de/c/service?question=105818",
+      "evidence_quote": "In Ihrem Tchibo Online-Konto können Sie jederzeit den Status Ihrer Bestellung einsehen.",
+      "quote_verified": true,
+      "answer": "You can track your order status in your Tchibo Online account.",
+      "reason": "The excerpt provides a specific method to track the order by accessing the Tchibo Online account.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=105818"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-datenschutz-erhebung-tracking-daten"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-app"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-verbraucherinformationen-gefahrgut"
+        },
+        {
+          "url": "https://www.tchibo.de/c/service-filiale"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": true,
+      "human_note": ""
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.tchibo.de/c/service?question=499436&category=0&title=kaffeemaschine-defekt-nach-ablauf-der-garantie---welche-optionen-oder-serviceleistungen-gibt-es-",
+        "https://www.tchibo.de/c/reparaturservice"
+      ],
+      "fulfilled": false,
+      "confidence": 0.5,
+      "evidence_url": "https://www.tchibo.de/c/service?question=499436&category=0&title=kaffeemaschine-defekt-nach-ablauf-der-garantie---welche-optionen-oder-serviceleistungen-gibt-es-",
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not specify the warranty duration or the process for making a warranty claim.",
+      "reason": "The excerpts mention warranty-related services but do not provide specific information about the warranty duration or how to make a claim.",
+      "excerpts": [
+        {
+          "url": "https://www.tchibo.de/c/service?question=499436&category=0&title=kaffeemaschine-defekt-nach-ablauf-der-garantie---welche-optionen-oder-serviceleistungen-gibt-es-"
+        },
+        {
+          "url": "https://www.tchibo.de/c/reparaturservice"
+        }
+      ],
+      "decided_by": "human",
+      "judge_pass": false,
+      "human_note": ""
+    }
+  ],
+  "rescored": true,
+  "verification": {
+    "human_checked": 9,
+    "failures_human_confirmed": 1,
+    "failures_total": 1
+  }
+}

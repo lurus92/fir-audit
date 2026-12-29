@@ -1,0 +1,29 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.hervis.at",
+  "auditedAt": "2026-12-23T13:32:00.215Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.hervis.at/policies/refund-policy",
+      "https://www.hervis.at/policies/terms-of-service"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "low-coverage",
+    "reason": "only 2 help/policy page(s) reachable without JavaScript"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": [],
+  "name": "Hervis"
+}

@@ -1,0 +1,438 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.mediamarkt.de",
+  "auditedAt": "2026-12-23T13:32:19.918Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.mediamarkt.de/de/campaign/lieferung_nrw",
+      "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+      "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill",
+      "https://www.mediamarkt.de/de/campaign/info_tiefstpreis",
+      "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung",
+      "https://www.mediamarkt.de/de/content/themen-specials/services",
+      "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung",
+      "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+      "https://www.mediamarkt.de/de/service/lieferung",
+      "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+      "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie",
+      "https://www.mediamarkt.de/de/service/garantie-versicherung",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/kaffeemaschinen-reparatur-wartung",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/recht-auf-reparatur",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/iphone-reparatur",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/samsung-handy-reparatur",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/google-pixel-reparatur",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-berlin",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-regensburg",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-muenchen",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-dortmund",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-hannover",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-leipzig",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-aachen",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-aalen",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-albstadt",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-alzey",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-amberg",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-ansbach",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-aschaffenburg",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-augsburg",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-backnang",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-duerrheim",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-hersfeld",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-homburg",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-kreuznach",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-neustadt",
+      "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur-bad-oeynhausen"
+    ],
+    "pagesSkipped": 3,
+    "skipped": [
+      {
+        "url": "https://www.mediamarkt.de/",
+        "reason": "403 text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://faq.mediamarkt.de/app/contact",
+        "reason": "disallowed by robots.txt"
+      },
+      {
+        "url": "https://www.mediamarkt.de/de/category/kontaktgrill-760.html",
+        "reason": "403 text/html; charset=UTF-8"
+      }
+    ]
+  },
+  "access": {
+    "status": "ok"
+  },
+  "warnings": [],
+  "summary": {
+    "total": 10,
+    "failed": 3,
+    "fir": 0.3,
+    "threshold": 0.6,
+    "byIntent": {
+      "Support": {
+        "total": 5,
+        "failed": 0,
+        "fir": 0
+      },
+      "Pricing": {
+        "total": 4,
+        "failed": 2,
+        "fir": 0.5
+      },
+      "Product research": {
+        "total": 1,
+        "failed": 1,
+        "fir": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "returns-window",
+      "task": "How many days do I have to return an item?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+      "evidence_quote": "Sie können die Waren auch nach Ablauf der 14-tägigen Widerrufsfrist (bei Onlinekauf) ohne Angabe von Gründen zurückgeben, indem Sie die Ware innerhalb von 30 Tagen ab dem Tag,",
+      "quote_verified": true,
+      "answer": "You have 30 days to return an item after the 14-day withdrawal period.",
+      "reason": "The excerpt clearly states that items can be returned within 30 days after the 14-day withdrawal period.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+        }
+      ]
+    },
+    {
+      "id": "returns-cost",
+      "task": "Are returns free, or do I have to pay for return shipping?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+      "evidence_quote": "Dann logge dich jetzt ein und erhalte dein kostenloses Retourenlabel ganz einfach in deinem Account.",
+      "quote_verified": true,
+      "answer": "Returns are free if you have an account and use the return label provided.",
+      "reason": "The excerpt clearly states that returns can be free if the customer logs into their account to obtain a return label.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
+        }
+      ]
+    },
+    {
+      "id": "shipping-cost",
+      "task": "How much does shipping cost, and from what order value is it free?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung"
+      ],
+      "fulfilled": false,
+      "confidence": 0.9,
+      "evidence_url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+      "evidence_quote": "Standardversand ab 69 Euro* kostenlos Standardversand <69 Euro 4,99 Euro",
+      "quote_verified": false,
+      "answer": "Shipping is free for orders over 69 Euros; otherwise, it costs 4.99 Euros.",
+      "reason": "Judged answered, but its evidence quote is not in the page text; counted as not fulfilled. (The excerpts provide specific shipping costs and the order value for free shipping.)",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung"
+        }
+      ]
+    },
+    {
+      "id": "delivery-time",
+      "task": "How long does standard delivery take?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+        "https://www.mediamarkt.de/de/service/lieferung",
+        "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+      "evidence_quote": "Die Lieferung eines Produktes beträgt in der Regel 1 bis 2 Werktage",
+      "quote_verified": true,
+      "answer": "Standard delivery takes typically 1 to 2 working days.",
+      "reason": "The excerpt provides a specific timeframe for standard delivery, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests"
+        }
+      ]
+    },
+    {
+      "id": "countries",
+      "task": "Which countries do you deliver to?",
+      "intent": "Product research",
+      "candidates": [
+        "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill"
+      ],
+      "fulfilled": false,
+      "confidence": 0,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not specify the countries to which delivery is available.",
+      "reason": "There is no mention of delivery countries in the provided excerpts.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/brand/braun/kuechenkleingeraete/kontaktgrill"
+        }
+      ]
+    },
+    {
+      "id": "payment-methods",
+      "task": "Which payment methods do you accept?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie",
+        "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+      "evidence_quote": "Zahlungsarten PayPal und Kreditkarte.",
+      "quote_verified": true,
+      "answer": "The accepted payment methods are PayPal and credit card.",
+      "reason": "The excerpts clearly state the payment methods accepted for orders, fulfilling the task.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "task": "Can I pay by invoice (Kauf auf Rechnung)?",
+      "intent": "Pricing",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests",
+        "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung",
+        "https://www.mediamarkt.de/de/content/themen-specials/services"
+      ],
+      "fulfilled": false,
+      "confidence": 0,
+      "evidence_url": null,
+      "evidence_quote": null,
+      "quote_verified": false,
+      "answer": "The excerpts do not provide information about paying by invoice.",
+      "reason": "There is no mention of payment methods, specifically regarding the option to pay by invoice.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/heim-garten/kueche/kontaktgrills-in-tests"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/themen-specials/services/technik-leihen-mit-grover-erfahrung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/content/themen-specials/services"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "task": "How can I reach customer service, and when are they available?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie",
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur"
+      ],
+      "fulfilled": true,
+      "confidence": 1,
+      "evidence_url": "https://www.mediamarkt.de/de/service/reparatur-wartung",
+      "evidence_quote": "Kundenservice: 0221 / 22 243 333 Mo. - Sa.: 8:00 - 21:00 Uhr // Sonn- und Feiertage: 9:00 - 18:00 Uhr",
+      "quote_verified": true,
+      "answer": "You can reach customer service at 0221 / 22 243 333, available Mon-Sat 8:00-21:00 and Sun 9:00-18:00.",
+      "reason": "The excerpts provide a specific contact number and the exact availability times for customer service.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung/handy-reparatur"
+        }
+      ]
+    },
+    {
+      "id": "track-order",
+      "task": "How do I track my order?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung",
+        "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+        "https://www.mediamarkt.de/de/service/umtausch-rueckgabe",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung/kaffeemaschinen-reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/lieferung"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung",
+      "evidence_quote": "Mit der Versandbestätigung erhältst du einen Link zur Sendungsverfolgung deines Paketes.",
+      "quote_verified": true,
+      "answer": "You can track your order using the tracking link provided in your shipping confirmation email.",
+      "reason": "The excerpt provides a specific method to track an order through a link in the shipping confirmation email.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/sofort-lieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung/standardlieferung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/umtausch-rueckgabe"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung/kaffeemaschinen-reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/lieferung"
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "task": "How long is the warranty, and how do I make a warranty claim?",
+      "intent": "Support",
+      "candidates": [
+        "https://www.mediamarkt.de/de/service/reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung/recht-auf-reparatur",
+        "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung/kaffeemaschinen-reparatur-wartung",
+        "https://www.mediamarkt.de/de/service/reparatur-wartung/iphone-reparatur"
+      ],
+      "fulfilled": true,
+      "confidence": 0.9,
+      "evidence_url": "https://www.mediamarkt.de/de/service/reparatur-wartung/recht-auf-reparatur",
+      "evidence_quote": "verlängert sich die Gewährleistungsfrist einmalig um weitere 12 Monate – auf dann insgesamt 3 Jahre.",
+      "quote_verified": true,
+      "answer": "The warranty is 2 years, extendable to 3 years if repaired under warranty.",
+      "reason": "The excerpts specify that the warranty can be extended to 3 years if a repair is done under warranty, providing a clear answer.",
+      "excerpts": [
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung/recht-auf-reparatur"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/garantie-versicherung/plusgarantie"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung/kaffeemaschinen-reparatur-wartung"
+        },
+        {
+          "url": "https://www.mediamarkt.de/de/service/reparatur-wartung/iphone-reparatur"
+        }
+      ]
+    }
+  ],
+  "name": "MediaMarkt DE"
+}

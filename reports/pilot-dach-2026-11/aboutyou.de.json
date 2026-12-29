@@ -1,0 +1,30 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.aboutyou.de",
+  "auditedAt": "2026-10-22T16:00:09.515Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [],
+    "pagesSkipped": 1,
+    "skipped": [
+      {
+        "url": "https://www.aboutyou.de/hub/streetwear",
+        "reason": "disallowed by robots.txt"
+      }
+    ]
+  },
+  "access": {
+    "status": "no-help-content",
+    "reason": "no help or policy page reachable without JavaScript"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": []
+}

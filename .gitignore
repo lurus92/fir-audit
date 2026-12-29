@@ -2,6 +2,10 @@ node_modules/
 .env
 .DS_Store
 fir-*.json
-reports/
+reports/*
+!reports/pilot-dach-2026-11/
+!reports/2026-12-23-rerun/
+contacts*.csv
+outreach-notes.json
 local/
 outreach/

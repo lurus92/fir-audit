@@ -1,0 +1,28 @@
+{
+  "tool": "fir-audit",
+  "version": "0.1.0",
+  "site": "https://www.on.com",
+  "auditedAt": "2026-12-23T13:32:21.826Z",
+  "mode": "static",
+  "settings": {
+    "maxPages": 40,
+    "threshold": 0.6,
+    "model": "gpt-4o-mini"
+  },
+  "crawl": {
+    "pagesFetched": 40,
+    "servicePages": [
+      "https://www.on.com/en-it/explore/faq-erp"
+    ],
+    "pagesSkipped": 0,
+    "skipped": []
+  },
+  "access": {
+    "status": "low-coverage",
+    "reason": "only 1 help/policy page(s) reachable without JavaScript"
+  },
+  "warnings": [],
+  "summary": null,
+  "results": [],
+  "name": "On"
+}
